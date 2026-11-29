@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-28T09:36:54.488670+00:00",
+  "generated_utc": "2026-11-29T09:38:53.326711+00:00",
   "apps": [
     {
       "appName": "Aha",
@@ -7,10 +7,10 @@
         "rating": 4.52735
       },
       "android": {
-        "rating": 4.4229712
+        "rating": 4.423114
       },
       "sentiment": {
-        "score": 0.625,
+        "score": 0.653,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -19,19 +19,19 @@
             "platform": "Android"
           },
           {
-            "text": "superb picture",
-            "rating": 3,
+            "text": "excellent",
+            "rating": 5,
             "platform": "Android"
           },
           {
-            "text": "very nice",
+            "text": "superb",
             "rating": 5,
             "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "very bad 👎",
+            "text": "Video streaming quality is worst. They say it as 4K and it's 360P or 144",
             "rating": 1,
             "platform": "Android"
           },
@@ -48,15 +48,15 @@
         ],
         "drivers": [
           {
+            "label": "stream",
+            "trend": "steady"
+          },
+          {
             "label": "login",
             "trend": "steady"
           },
           {
             "label": "ads",
-            "trend": "steady"
-          },
-          {
-            "label": "buffer",
             "trend": "steady"
           }
         ]
@@ -65,10 +65,10 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53508
+        "rating": 4.53564
       },
       "android": {
-        "rating": 4.6045046
+        "rating": 4.6052947
       },
       "sentiment": {
         "score": 0.579,
@@ -125,10 +125,10 @@
         "rating": 2.28298
       },
       "android": {
-        "rating": 3.4462152
+        "rating": 3.4538152
       },
       "sentiment": {
-        "score": 0.528,
+        "score": 0.524,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -194,7 +194,7 @@
         "rating": 4.44313
       },
       "android": {
-        "rating": 3.7146893
+        "rating": 3.7150917
       },
       "sentiment": {
         "score": 0.5,
@@ -255,10 +255,10 @@
         "rating": 2.78842
       },
       "android": {
-        "rating": 3.5076842
+        "rating": 3.5077004
       },
       "sentiment": {
-        "score": 0.51,
+        "score": 0.486,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -279,40 +279,40 @@
         ],
         "topNegative": [
           {
-            "text": "The app lacks all the time which is really frustrating.",
+            "text": "Stop taking off rebelde I hate it I still not done watching it put it backkkkkkkk",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
-            "text": "Terrible App do not waste your money.",
+            "text": "No la bajes se tarda horrible eso si te cobran bien puntual y lo peor es que no hay servicio al cliente para mejorar el servicio . Univisión se lees esto realmente es horrible la aplicación por más y mejor internet tengas en tu casa o en el trabajo .",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
-            "text": "This app is a joke. I don't recommend downloading. This app continues to fail to send a notification to it subscribers. And it makes you reinstall your subscription. Despite there still charging for monthly payments. the process to delete your account/ cancel your subscription is ridiculous. And they still have the nerve to charge you after you cancel. And deleting your profile account is another nightmare of process. this company is terrible!",
+            "text": "horrible actualización se pausa mucho",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           }
         ],
         "drivers": [
           {
-            "label": "ads",
-            "trend": "steady"
+            "label": "stream",
+            "trend": "worsening"
           },
           {
-            "label": "update",
-            "trend": "steady"
+            "label": "ads",
+            "trend": "worsening"
           },
           {
             "label": "crash",
-            "trend": "steady"
+            "trend": "worsening"
           },
           {
-            "label": "stream",
-            "trend": "steady"
+            "label": "update",
+            "trend": "worsening"
           },
           {
-            "label": "slow",
+            "label": "buffer",
             "trend": "steady"
           }
         ]
@@ -321,10 +321,10 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75282
+        "rating": 4.75286
       },
       "android": {
-        "rating": 4.265
+        "rating": 4.255
       },
       "sentiment": {
         "score": 0.615,
