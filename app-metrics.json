@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-11-30T10:47:56.879527+00:00",
+  "generated_utc": "2026-12-01T18:19:08.496684+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52738
+        "rating": 4.52733
       },
       "android": {
-        "rating": 4.4232063
+        "rating": 4.4229655
       },
       "sentiment": {
-        "score": 0.567,
+        "score": 0.565,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -31,17 +31,17 @@
         ],
         "topNegative": [
           {
+            "text": "All are very boring",
+            "rating": 1,
+            "platform": "iOS"
+          },
+          {
+            "text": "worst app",
+            "rating": 1,
+            "platform": "Android"
+          },
+          {
             "text": "Video streaming quality is worst. They say it as 4K and it's 360P or 144",
-            "rating": 1,
-            "platform": "Android"
-          },
-          {
-            "text": "terrible. I just wanted to watch a show but after the subscription couldn't view any content. keep on asking for subscriptions again and again even if it is done. Then auto pay cuttings for 99 Rs will be Rs/- 149 seems cheating",
-            "rating": 1,
-            "platform": "Android"
-          },
-          {
-            "text": "boring",
             "rating": 1,
             "platform": "Android"
           }
@@ -73,10 +73,10 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53552
+        "rating": 4.53523
       },
       "android": {
-        "rating": 4.6045675
+        "rating": 4.6046023
       },
       "sentiment": {
         "score": 0.55,
@@ -145,10 +145,10 @@
         "rating": 2.28298
       },
       "android": {
-        "rating": 3.46
+        "rating": 3.471774
       },
       "sentiment": {
-        "score": 0.519,
+        "score": 0.518,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -199,7 +199,7 @@
           },
           {
             "label": "update",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "slow",
@@ -211,10 +211,10 @@
     {
       "appName": "Univision",
       "ios": {
-        "rating": 4.44318
+        "rating": 4.4432
       },
       "android": {
-        "rating": 3.7150917
+        "rating": 3.705799
       },
       "sentiment": {
         "score": 0.492,
@@ -349,7 +349,7 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75282
+        "rating": 4.75286
       },
       "android": {
         "rating": 4.255
@@ -417,7 +417,7 @@
         "rating": 0
       },
       "android": {
-        "rating": 4.6126914
+        "rating": 4.612522
       },
       "sentiment": {
         "score": 0.615,
