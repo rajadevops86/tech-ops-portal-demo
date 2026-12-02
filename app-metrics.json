@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T18:19:08.496684+00:00",
+  "generated_utc": "2026-12-02T23:34:02.400483+00:00",
   "apps": [
     {
       "appName": "Aha",
@@ -7,10 +7,10 @@
         "rating": 4.52733
       },
       "android": {
-        "rating": 4.4229655
+        "rating": 4.4229374
       },
       "sentiment": {
-        "score": 0.565,
+        "score": 0.572,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -73,10 +73,10 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53523
+        "rating": 4.53613
       },
       "android": {
-        "rating": 4.6046023
+        "rating": 4.604216
       },
       "sentiment": {
         "score": 0.55,
@@ -145,7 +145,7 @@
         "rating": 2.28298
       },
       "android": {
-        "rating": 3.471774
+        "rating": 3.492
       },
       "sentiment": {
         "score": 0.518,
@@ -214,7 +214,7 @@
         "rating": 4.4432
       },
       "android": {
-        "rating": 3.705799
+        "rating": 3.7132769
       },
       "sentiment": {
         "score": 0.492,
@@ -280,13 +280,13 @@
     {
       "appName": "Univision Now",
       "ios": {
-        "rating": 2.78842
+        "rating": 2.788
       },
       "android": {
-        "rating": 3.5103889
+        "rating": 3.5064104
       },
       "sentiment": {
-        "score": 0.486,
+        "score": 0.49,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -307,17 +307,17 @@
         ],
         "topNegative": [
           {
+            "text": "This app is a joke. I don't recommend downloading. This app continues to fail to send a notification to it subscribers. And it makes you reinstall your subscription. Despite there still charging for monthly payments. the process to delete your account/ cancel your subscription is ridiculous. And they still have the nerve to charge you after you cancel. And deleting your profile account is another nightmare of process. this company is terrible!",
+            "rating": 1,
+            "platform": "Android"
+          },
+          {
             "text": "Stop taking off rebelde I hate it I still not done watching it put it backkkkkkkk",
             "rating": 1,
             "platform": "iOS"
           },
           {
             "text": "No la bajes se tarda horrible eso si te cobran bien puntual y lo peor es que no hay servicio al cliente para mejorar el servicio . Univisión se lees esto realmente es horrible la aplicación por más y mejor internet tengas en tu casa o en el trabajo .",
-            "rating": 1,
-            "platform": "iOS"
-          },
-          {
-            "text": "horrible actualización se pausa mucho",
             "rating": 1,
             "platform": "iOS"
           }
@@ -349,13 +349,13 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75286
+        "rating": 4.75276
       },
       "android": {
         "rating": 4.255
       },
       "sentiment": {
-        "score": 0.575,
+        "score": 0.576,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -376,6 +376,11 @@
         ],
         "topNegative": [
           {
+            "text": "These greedy a-holes really expect the avg customer to sit through no less than 20 minutes of advertising to watch a heavily edited, heavily censored 1.5 hour movie. Complete garbage.",
+            "rating": 1,
+            "platform": "iOS"
+          },
+          {
             "text": "I like the app, but it’s so annoying to watch the same ads over and over! Same Real Milk ad, same Macdonald’s ad! Every 2 minutes and then the same ads, you cant skip bc they have you watch ads!! I get the ads make the app free, but jeez, gives me anxiety to hear the same ads every 2 minutes. Plus towards the end it doesn’t let the episode finish when they change it to the next one which starts with ads so I cant see how that episode ends!",
             "rating": 1,
             "platform": "iOS"
@@ -384,11 +389,6 @@
             "text": "It constantly says error or connection issues even though other seasons and episodes work. Only wanted to watch ONE show specifically so my family could understand but it kept saying error… again and again, I’ve seen this issue happen. Didn’t even get past the 4th episode in the FIRST SEASON and the app started having issues. The app seems to have just this major issue besides the lack of variety in movies but it’s SUPER INCONVENIENT.",
             "rating": 1,
             "platform": "iOS"
-          },
-          {
-            "text": "Every time I try to watch Turkish programs, the music is too high & u hardly understand what they are talking bc the music overtakes",
-            "rating": 1,
-            "platform": "Android"
           }
         ],
         "drivers": [
