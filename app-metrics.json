@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-12-04T02:41:12.704064+00:00",
+  "generated_utc": "2026-12-05T09:57:46.521665+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.5273
+        "rating": 4.52731
       },
       "android": {
-        "rating": 4.4232235
+        "rating": 4.4232297
       },
       "sentiment": {
-        "score": 0.577,
+        "score": 0.569,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -19,14 +19,14 @@
             "platform": "Android"
           },
           {
-            "text": "superb",
-            "rating": 5,
-            "platform": "Android"
-          },
-          {
             "text": "Very good",
             "rating": 5,
             "platform": "iOS"
+          },
+          {
+            "text": "very good",
+            "rating": 5,
+            "platform": "Android"
           }
         ],
         "topNegative": [
@@ -73,13 +73,13 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53573
+        "rating": 4.53687
       },
       "android": {
-        "rating": 4.6023064
+        "rating": 4.6027117
       },
       "sentiment": {
-        "score": 0.547,
+        "score": 0.581,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -100,9 +100,9 @@
         ],
         "topNegative": [
           {
-            "text": "I just subscribed but can't access the game that I wanted to watch!",
+            "text": "I will not recommend this application to someone, it always need to UPGRADE your SUBSCRIPTION before watching an NBA game, additionally there's no replay. I am disappointed, as I expected to watch NBA game after its scheduled time. Unfortunately, you didn't meet my expectation.",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
             "text": "useless",
@@ -118,18 +118,6 @@
         "drivers": [
           {
             "label": "stream",
-            "trend": "worsening"
-          },
-          {
-            "label": "update",
-            "trend": "steady"
-          },
-          {
-            "label": "crash",
-            "trend": "steady"
-          },
-          {
-            "label": "login",
             "trend": "steady"
           },
           {
@@ -142,46 +130,46 @@
     {
       "appName": "Unifi TV 2.0",
       "ios": {
-        "rating": 2.28298
+        "rating": 2.28752
       },
       "android": {
-        "rating": 3.502008
+        "rating": 3.528
       },
       "sentiment": {
-        "score": 0.518,
+        "score": 0.521,
         "scoreDelta": 0,
         "topPositive": [
-          {
-            "text": "Best App for FIFA",
-            "rating": 5,
-            "platform": "iOS"
-          },
           {
             "text": "Excellent",
             "rating": 5,
             "platform": "Android"
           },
           {
-            "text": "Very good",
+            "text": "good",
+            "rating": 3,
+            "platform": "Android"
+          },
+          {
+            "text": "thanks a lot. keep going. y'all the best",
             "rating": 5,
-            "platform": "iOS"
+            "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "what this 400203? error without solution. so stupid",
+            "text": "Winner of the worst service. You call me to upgrade the plan I've been using and I agree. What did I get? I can't streaming the new plan, keeps asking me to Activate, didn't know how to activate and when I contacted you hardly to reach you. No chance I'll unsubscribe.",
             "rating": 1,
             "platform": "Android"
           },
           {
-            "text": "Terrible experience on TV because of the lag and the interface. Badly optimised. Fix this.",
+            "text": "Cannot log in even after clearing cache and reinstall. This was included in my fibre broadband. For years paid the extra monthly RM30 yet cannot access. terrible",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "Unfriendly, the worst authentication",
+            "text": "what this 400203? error without solution. so stupid",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           }
         ],
         "drivers": [
@@ -191,11 +179,11 @@
           },
           {
             "label": "crash",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "stream",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "update",
@@ -211,13 +199,13 @@
     {
       "appName": "Univision",
       "ios": {
-        "rating": 4.44325
+        "rating": 4.4432
       },
       "android": {
-        "rating": 3.7132769
+        "rating": 3.7096317
       },
       "sentiment": {
-        "score": 0.492,
+        "score": 0.5,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -238,9 +226,9 @@
         ],
         "topNegative": [
           {
-            "text": "TERRIBLE I connected my cable account and it is still saying I can’t watch on the app but when I connect on the Univision website it works. It did also work before. FIX YOUR APP",
+            "text": "Cannot connect if I'm streaming through YouTube TV. stupid",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
             "text": "Univision Now 2.0, Terrible 1/10",
@@ -255,23 +243,15 @@
         ],
         "drivers": [
           {
-            "label": "ads",
-            "trend": "worsening"
-          },
-          {
             "label": "stream",
-            "trend": "worsening"
-          },
-          {
-            "label": "update",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "crash",
             "trend": "steady"
           },
           {
-            "label": "login",
+            "label": "ads",
             "trend": "steady"
           }
         ]
@@ -280,13 +260,13 @@
     {
       "appName": "Univision Now",
       "ios": {
-        "rating": 2.788
+        "rating": 2.78741
       },
       "android": {
-        "rating": 3.5064104
+        "rating": 3.5024154
       },
       "sentiment": {
-        "score": 0.49,
+        "score": 0.51,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -307,40 +287,40 @@
         ],
         "topNegative": [
           {
-            "text": "This app is a joke. I don't recommend downloading. This app continues to fail to send a notification to it subscribers. And it makes you reinstall your subscription. Despite there still charging for monthly payments. the process to delete your account/ cancel your subscription is ridiculous. And they still have the nerve to charge you after you cancel. And deleting your profile account is another nightmare of process. this company is terrible!",
+            "text": "The app lacks all the time which is really frustrating.",
             "rating": 1,
             "platform": "Android"
           },
           {
-            "text": "Stop taking off rebelde I hate it I still not done watching it put it backkkkkkkk",
+            "text": "Terrible App do not waste your money.",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "No la bajes se tarda horrible eso si te cobran bien puntual y lo peor es que no hay servicio al cliente para mejorar el servicio . Univisión se lees esto realmente es horrible la aplicación por más y mejor internet tengas en tu casa o en el trabajo .",
+            "text": "This app is a joke. I don't recommend downloading. This app continues to fail to send a notification to it subscribers. And it makes you reinstall your subscription. Despite there still charging for monthly payments. the process to delete your account/ cancel your subscription is ridiculous. And they still have the nerve to charge you after you cancel. And deleting your profile account is another nightmare of process. this company is terrible!",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           }
         ],
         "drivers": [
           {
-            "label": "stream",
-            "trend": "worsening"
-          },
-          {
             "label": "ads",
-            "trend": "worsening"
-          },
-          {
-            "label": "crash",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "update",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
-            "label": "buffer",
+            "label": "crash",
+            "trend": "steady"
+          },
+          {
+            "label": "stream",
+            "trend": "steady"
+          },
+          {
+            "label": "slow",
             "trend": "steady"
           }
         ]
@@ -349,15 +329,20 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75286
+        "rating": 4.75298
       },
       "android": {
         "rating": 4.255
       },
       "sentiment": {
-        "score": 0.575,
+        "score": 0.58,
         "scoreDelta": 0,
         "topPositive": [
+          {
+            "text": "Are the best 🥰",
+            "rating": 5,
+            "platform": "iOS"
+          },
           {
             "text": "awesome 😎👍",
             "rating": 5,
@@ -365,11 +350,6 @@
           },
           {
             "text": "great",
-            "rating": 5,
-            "platform": "Android"
-          },
-          {
-            "text": "Great 👍",
             "rating": 5,
             "platform": "Android"
           }
