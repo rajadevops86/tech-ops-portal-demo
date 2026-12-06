@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T09:57:46.521665+00:00",
+  "generated_utc": "2026-12-06T09:39:54.111871+00:00",
   "apps": [
     {
       "appName": "Aha",
@@ -7,17 +7,12 @@
         "rating": 4.52731
       },
       "android": {
-        "rating": 4.4232297
+        "rating": 4.423297
       },
       "sentiment": {
-        "score": 0.569,
+        "score": 0.566,
         "scoreDelta": 0,
         "topPositive": [
-          {
-            "text": "excellent",
-            "rating": 5,
-            "platform": "Android"
-          },
           {
             "text": "Very good",
             "rating": 5,
@@ -25,6 +20,11 @@
           },
           {
             "text": "very good",
+            "rating": 5,
+            "platform": "Android"
+          },
+          {
+            "text": "very good aha 👍",
             "rating": 5,
             "platform": "Android"
           }
@@ -76,7 +76,7 @@
         "rating": 4.53687
       },
       "android": {
-        "rating": 4.6027117
+        "rating": 4.601078
       },
       "sentiment": {
         "score": 0.581,
@@ -136,7 +136,7 @@
         "rating": 3.528
       },
       "sentiment": {
-        "score": 0.521,
+        "score": 0.525,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -199,7 +199,7 @@
     {
       "appName": "Univision",
       "ios": {
-        "rating": 4.4432
+        "rating": 4.44325
       },
       "android": {
         "rating": 3.7096317
