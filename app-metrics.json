@@ -1,18 +1,23 @@
 {
-  "generated_utc": "2026-12-07T10:45:26.839756+00:00",
+  "generated_utc": "2026-12-08T12:35:55.256553+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52724
+        "rating": 4.52723
       },
       "android": {
-        "rating": 4.423607
+        "rating": 4.4237413
       },
       "sentiment": {
-        "score": 0.566,
+        "score": 0.584,
         "scoreDelta": 0,
         "topPositive": [
+          {
+            "text": "superb",
+            "rating": 5,
+            "platform": "Android"
+          },
           {
             "text": "Very good",
             "rating": 5,
@@ -22,14 +27,14 @@
             "text": "very good",
             "rating": 5,
             "platform": "Android"
-          },
-          {
-            "text": "Good",
-            "rating": 5,
-            "platform": "iOS"
           }
         ],
         "topNegative": [
+          {
+            "text": "Paid for 4k quality with aha Gold but video literally plays at 720p. Disappointed....",
+            "rating": 2,
+            "platform": "Android"
+          },
           {
             "text": "Even after paying subscription ads pop up, it’s annoying as hell",
             "rating": 1,
@@ -39,11 +44,6 @@
             "text": "All are very boring",
             "rating": 1,
             "platform": "iOS"
-          },
-          {
-            "text": "worst app",
-            "rating": 1,
-            "platform": "Android"
           }
         ],
         "drivers": [
@@ -73,13 +73,13 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53667
+        "rating": 4.53695
       },
       "android": {
-        "rating": 4.6008353
+        "rating": 4.602029
       },
       "sentiment": {
-        "score": 0.581,
+        "score": 0.552,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -105,19 +105,31 @@
             "platform": "Android"
           },
           {
-            "text": "useless",
+            "text": "I just subscribed but can't access the game that I wanted to watch!",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
-            "text": "Pakiayos naman po ng app nyo di po kasi makanood ng NBA eh. (Sorry, an error occurred) po nakalagay.",
-            "rating": 2,
+            "text": "useless",
+            "rating": 1,
             "platform": "Android"
           }
         ],
         "drivers": [
           {
             "label": "stream",
+            "trend": "worsening"
+          },
+          {
+            "label": "update",
+            "trend": "steady"
+          },
+          {
+            "label": "crash",
+            "trend": "steady"
+          },
+          {
+            "label": "login",
             "trend": "steady"
           },
           {
@@ -133,43 +145,43 @@
         "rating": 2.28752
       },
       "android": {
-        "rating": 3.512
+        "rating": 3.516
       },
       "sentiment": {
-        "score": 0.525,
+        "score": 0.521,
         "scoreDelta": 0,
         "topPositive": [
+          {
+            "text": "Best App for FIFA",
+            "rating": 5,
+            "platform": "iOS"
+          },
           {
             "text": "Excellent",
             "rating": 5,
             "platform": "Android"
           },
           {
-            "text": "good",
-            "rating": 3,
-            "platform": "Android"
-          },
-          {
-            "text": "thanks a lot. keep going. y'all the best",
+            "text": "Very good",
             "rating": 5,
-            "platform": "Android"
+            "platform": "iOS"
           }
         ],
         "topNegative": [
           {
-            "text": "Winner of the worst service. You call me to upgrade the plan I've been using and I agree. What did I get? I can't streaming the new plan, keeps asking me to Activate, didn't know how to activate and when I contacted you hardly to reach you. No chance I'll unsubscribe.",
-            "rating": 1,
-            "platform": "Android"
-          },
-          {
-            "text": "Cannot log in even after clearing cache and reinstall. This was included in my fibre broadband. For years paid the extra monthly RM30 yet cannot access. terrible",
-            "rating": 1,
-            "platform": "Android"
-          },
-          {
             "text": "what this 400203? error without solution. so stupid",
             "rating": 1,
             "platform": "Android"
+          },
+          {
+            "text": "Terrible experience on TV because of the lag and the interface. Badly optimised. Fix this.",
+            "rating": 1,
+            "platform": "iOS"
+          },
+          {
+            "text": "Unfriendly, the worst authentication",
+            "rating": 1,
+            "platform": "iOS"
           }
         ],
         "drivers": [
@@ -179,11 +191,11 @@
           },
           {
             "label": "crash",
-            "trend": "steady"
+            "trend": "worsening"
           },
           {
             "label": "stream",
-            "trend": "steady"
+            "trend": "worsening"
           },
           {
             "label": "update",
@@ -205,7 +217,7 @@
         "rating": 3.7078013
       },
       "sentiment": {
-        "score": 0.5,
+        "score": 0.492,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -226,9 +238,9 @@
         ],
         "topNegative": [
           {
-            "text": "Cannot connect if I'm streaming through YouTube TV. stupid",
+            "text": "TERRIBLE I connected my cable account and it is still saying I can’t watch on the app but when I connect on the Univision website it works. It did also work before. FIX YOUR APP",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
             "text": "Univision Now 2.0, Terrible 1/10",
@@ -243,15 +255,23 @@
         ],
         "drivers": [
           {
+            "label": "ads",
+            "trend": "worsening"
+          },
+          {
             "label": "stream",
-            "trend": "steady"
+            "trend": "worsening"
+          },
+          {
+            "label": "update",
+            "trend": "worsening"
           },
           {
             "label": "crash",
             "trend": "steady"
           },
           {
-            "label": "ads",
+            "label": "login",
             "trend": "steady"
           }
         ]
@@ -263,10 +283,10 @@
         "rating": 2.78741
       },
       "android": {
-        "rating": 3.5005376
+        "rating": 3.5018868
       },
       "sentiment": {
-        "score": 0.51,
+        "score": 0.49,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -287,40 +307,40 @@
         ],
         "topNegative": [
           {
-            "text": "The app lacks all the time which is really frustrating.",
-            "rating": 1,
-            "platform": "Android"
-          },
-          {
-            "text": "Terrible App do not waste your money.",
-            "rating": 1,
-            "platform": "Android"
-          },
-          {
             "text": "This app is a joke. I don't recommend downloading. This app continues to fail to send a notification to it subscribers. And it makes you reinstall your subscription. Despite there still charging for monthly payments. the process to delete your account/ cancel your subscription is ridiculous. And they still have the nerve to charge you after you cancel. And deleting your profile account is another nightmare of process. this company is terrible!",
             "rating": 1,
             "platform": "Android"
+          },
+          {
+            "text": "Stop taking off rebelde I hate it I still not done watching it put it backkkkkkkk",
+            "rating": 1,
+            "platform": "iOS"
+          },
+          {
+            "text": "No la bajes se tarda horrible eso si te cobran bien puntual y lo peor es que no hay servicio al cliente para mejorar el servicio . Univisión se lees esto realmente es horrible la aplicación por más y mejor internet tengas en tu casa o en el trabajo .",
+            "rating": 1,
+            "platform": "iOS"
           }
         ],
         "drivers": [
           {
-            "label": "ads",
-            "trend": "steady"
+            "label": "stream",
+            "trend": "worsening"
           },
           {
-            "label": "update",
-            "trend": "steady"
+            "label": "ads",
+            "trend": "worsening"
           },
           {
             "label": "crash",
-            "trend": "steady"
+            "trend": "worsening"
           },
           {
-            "label": "stream",
-            "trend": "steady"
+            "label": "update",
+            "trend": "worsening"
           },
           {
-            "label": "slow",
+            "label": "buffer",
             "trend": "steady"
           }
         ]
@@ -329,15 +349,20 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75284
+        "rating": 4.75289
       },
       "android": {
         "rating": 4.255
       },
       "sentiment": {
-        "score": 0.615,
+        "score": 0.58,
         "scoreDelta": 0,
         "topPositive": [
+          {
+            "text": "Are the best 🥰",
+            "rating": 5,
+            "platform": "iOS"
+          },
           {
             "text": "awesome 😎👍",
             "rating": 5,
@@ -347,23 +372,18 @@
             "text": "great",
             "rating": 5,
             "platform": "Android"
-          },
-          {
-            "text": "Great 👍",
-            "rating": 5,
-            "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "Me encanta aquí está mi novela favorita el secreto de feriha❤️",
-            "rating": 5,
-            "platform": "Android"
+            "text": "I like the app, but it’s so annoying to watch the same ads over and over! Same Real Milk ad, same Macdonald’s ad! Every 2 minutes and then the same ads, you cant skip bc they have you watch ads!! I get the ads make the app free, but jeez, gives me anxiety to hear the same ads every 2 minutes. Plus towards the end it doesn’t let the episode finish when they change it to the next one which starts with ads so I cant see how that episode ends!",
+            "rating": 1,
+            "platform": "iOS"
           },
           {
-            "text": "I don't even use this🤪",
+            "text": "It constantly says error or connection issues even though other seasons and episodes work. Only wanted to watch ONE show specifically so my family could understand but it kept saying error… again and again, I’ve seen this issue happen. Didn’t even get past the 4th episode in the FIRST SEASON and the app started having issues. The app seems to have just this major issue besides the lack of variety in movies but it’s SUPER INCONVENIENT.",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
             "text": "Every time I try to watch Turkish programs, the music is too high & u hardly understand what they are talking bc the music overtakes",
@@ -374,10 +394,14 @@
         "drivers": [
           {
             "label": "ads",
-            "trend": "steady"
+            "trend": "worsening"
           },
           {
             "label": "crash",
+            "trend": "steady"
+          },
+          {
+            "label": "login",
             "trend": "steady"
           },
           {
