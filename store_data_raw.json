@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T12:35:45.774152+00:00",
+  "generated_utc": "2026-12-09T13:56:01.762165+00:00",
   "apps": [
     {
       "app_name": "Aha",
@@ -8,7 +8,9 @@
         "country": "in",
         "summary": {
           "raw": {
-            "isGameCenterEnabled": false,
+            "features": [
+              "iosUniversal"
+            ],
             "screenshotUrls": [
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/44/67/b14467e1-993a-6364-7fb4-17b54c658c65/1.jpg/392x696bb.jpg",
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/2e/04/a32e0445-1505-0ff7-0989-ab4acdae91e6/2.jpg/392x696bb.jpg",
@@ -30,6 +32,7 @@
             ],
             "appletvScreenshotUrls": [],
             "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/59/3a/b3593a4e-89f5-bdd0-32ad-cd387893cbe0/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+            "isGameCenterEnabled": false,
             "advisories": [
               "Infrequent/Mild Cartoon or Fantasy Violence",
               "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
@@ -173,12 +176,10 @@
               "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
             ],
             "kind": "software",
-            "features": [
-              "iosUniversal"
-            ],
             "artistViewUrl": "https://apps.apple.com/in/developer/arha-media-and-broadcasting-pvt-ltd/id1488739000?uo=4",
             "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/59/3a/b3593a4e-89f5-bdd0-32ad-cd387893cbe0/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
             "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/59/3a/b3593a4e-89f5-bdd0-32ad-cd387893cbe0/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+            "averageUserRatingForCurrentVersion": 4.52721,
             "languageCodesISO2A": [
               "EN",
               "KN",
@@ -188,23 +189,23 @@
             ],
             "fileSizeBytes": "88244224",
             "formattedPrice": "Free",
+            "userRatingCountForCurrentVersion": 184226,
             "trackContentRating": "17+",
-            "averageUserRatingForCurrentVersion": 4.52723,
-            "userRatingCountForCurrentVersion": 184194,
-            "price": 0.0,
-            "genres": [
-              "Entertainment"
-            ],
             "artistId": 1488739000,
             "artistName": "Arha Media and Broadcasting Pvt Ltd",
-            "bundleId": "com.aha.ahaflix",
+            "price": 0.0,
+            "primaryGenreName": "Entertainment",
+            "primaryGenreId": 6016,
             "genreIds": [
               "6016"
             ],
-            "isVppDeviceBasedLicensingEnabled": true,
+            "sellerName": "ARHA MEDIA & BROADCASTING PRIVATE LIMITED",
+            "bundleId": "com.aha.ahaflix",
+            "releaseDate": "2019-12-31T08:00:00Z",
             "trackId": 1488739001,
             "trackName": "aha - 100% Local Entertainment",
-            "sellerName": "ARHA MEDIA & BROADCASTING PRIVATE LIMITED",
+            "minimumOsVersion": "15.0",
+            "isVppDeviceBasedLicensingEnabled": true,
             "currentVersionReleaseDate": "2026-12-07T04:51:41Z",
             "releaseNotes": "-- Bug fixes",
             "version": "4.3",
@@ -214,21 +215,38 @@
             "trackCensoredName": "aha - 100% Local Entertainment",
             "trackViewUrl": "https://apps.apple.com/in/app/aha-100-local-entertainment/id1488739001?uo=4",
             "contentAdvisoryRating": "17+",
-            "averageUserRating": 4.52723,
-            "releaseDate": "2019-12-31T08:00:00Z",
-            "minimumOsVersion": "15.0",
-            "primaryGenreName": "Entertainment",
-            "primaryGenreId": 6016,
-            "userRatingCount": 184194
+            "averageUserRating": 4.52721,
+            "genres": [
+              "Entertainment"
+            ],
+            "userRatingCount": 184226
           },
-          "average_rating": 4.52723,
-          "rating_count": 184194,
+          "average_rating": 4.52721,
+          "rating_count": 184226,
           "version": "4.3",
           "current_version_release_date": "2026-12-07T04:51:41Z",
           "track_name": "aha - 100% Local Entertainment",
           "bundle_id": "com.aha.ahaflix"
         },
         "reviews": [
+          {
+            "author": "ShivSoni",
+            "title": "Great App",
+            "text": "Must use app for Tamil and Telugu content. Best App.",
+            "rating": 5,
+            "updated": "2026-12-07T04:36:25-07:00",
+            "platform": "iOS",
+            "store": "apple"
+          },
+          {
+            "author": "Hari1027",
+            "title": "Video quality",
+            "text": "Video quality not good pls fix this issue",
+            "rating": 2,
+            "updated": "2026-12-03T20:37:57-07:00",
+            "platform": "iOS",
+            "store": "apple"
+          },
           {
             "author": "SSK198&",
             "title": "Worst interface and stupid app",
@@ -651,24 +669,6 @@
             "updated": "2026-02-28T03:22:57-07:00",
             "platform": "iOS",
             "store": "apple"
-          },
-          {
-            "author": "plajshdbbd",
-            "title": "Worst app ever",
-            "text": "App is too slow and it never opens any movie, worst app",
-            "rating": 2,
-            "updated": "2026-02-27T09:11:24-07:00",
-            "platform": "iOS",
-            "store": "apple"
-          },
-          {
-            "author": "Guggoo ni",
-            "title": "Slow",
-            "text": "Streaming of this app is too slow. Though my net speed shows 100 mbps, The app is not streaming",
-            "rating": 5,
-            "updated": "2026-02-25T07:08:15-07:00",
-            "platform": "iOS",
-            "store": "apple"
           }
         ]
       },
@@ -683,16 +683,16 @@
             "summary": "Watch Telugu and Tamil World Digital Premieres, Web Series and Exclusive Movies.",
             "installs": "10,000,000+",
             "minInstalls": 10000000,
-            "realInstalls": 40356082,
-            "score": 4.4237413,
-            "ratings": 1356436,
+            "realInstalls": 40373008,
+            "score": 4.4236484,
+            "ratings": 1356632,
             "reviews": 140436,
             "histogram": [
-              83901,
-              29947,
-              75879,
-              204444,
-              962259
+              83926,
+              29995,
+              75884,
+              204430,
+              962393
             ],
             "price": 0,
             "free": true,
@@ -766,14 +766,95 @@
             "appId": "ahaflix.tv",
             "url": "https://play.google.com/store/apps/details?id=ahaflix.tv&hl=en&gl=in"
           },
-          "average_rating": 4.4237413,
-          "rating_count": 1356436,
+          "average_rating": 4.4236484,
+          "rating_count": 1356632,
           "version": "Varies with device",
           "installs": "10,000,000+",
           "title": "aha - 100% Local Entertainment",
           "developer": "Arha Media & Broadcasting Private Limited"
         },
         "reviews": [
+          {
+            "author": "MANI POOVAI",
+            "title": "5.1.2",
+            "text": "Good 👍",
+            "rating": 5,
+            "updated": "2026-12-08T10:49:30",
+            "platform": "Android",
+            "store": "google_play"
+          },
+          {
+            "author": "Aq Niazi",
+            "title": "",
+            "text": "You will have to purchase this app before it will work again. Don't download it.",
+            "rating": 1,
+            "updated": "2026-12-08T10:43:23",
+            "platform": "Android",
+            "store": "google_play"
+          },
+          {
+            "author": "venkatesh thotapally",
+            "title": "5.0.9",
+            "text": "ok",
+            "rating": 5,
+            "updated": "2026-12-08T10:40:10",
+            "platform": "Android",
+            "store": "google_play"
+          },
+          {
+            "author": "Anant Sail",
+            "title": "5.1.2",
+            "text": "update subscription but not work very bad app",
+            "rating": 1,
+            "updated": "2026-12-08T10:38:23",
+            "platform": "Android",
+            "store": "google_play"
+          },
+          {
+            "author": "Anil Khairaliya",
+            "title": "",
+            "text": "fraud apps",
+            "rating": 1,
+            "updated": "2026-12-08T09:56:25",
+            "platform": "Android",
+            "store": "google_play"
+          },
+          {
+            "author": "Venkat Krishna",
+            "title": "5.0.9",
+            "text": "worst app too many ads for that content don't need that much money don't purchase",
+            "rating": 1,
+            "updated": "2026-12-08T08:44:57",
+            "platform": "Android",
+            "store": "google_play"
+          },
+          {
+            "author": "Shiva Shanker",
+            "title": "5.0.9",
+            "text": "wow",
+            "rating": 5,
+            "updated": "2026-12-08T06:50:35",
+            "platform": "Android",
+            "store": "google_play"
+          },
+          {
+            "author": "OMKAR N",
+            "title": "5.0.9",
+            "text": "super",
+            "rating": 5,
+            "updated": "2026-12-08T02:21:51",
+            "platform": "Android",
+            "store": "google_play"
+          },
+          {
+            "author": "srikanth ponnapalli",
+            "title": "5.0.9",
+            "text": "Mobile App doesn't support even HD+(1080P) watching in mobile, while other OTT apps support HDR or 8K. Who in the world are watching 720P videos in the world. Your add says 4K and doesn't support even 1080P in mobile. I have given in zero star if present",
+            "rating": 1,
+            "updated": "2026-12-07T15:37:53",
+            "platform": "Android",
+            "store": "google_play"
+          },
           {
             "author": "srinivas video",
             "title": "5.0.9",
@@ -1142,87 +1223,6 @@
             "updated": "2026-12-01T17:57:54",
             "platform": "Android",
             "store": "google_play"
-          },
-          {
-            "author": "Tarun Dumpala",
-            "title": "5.0.9",
-            "text": "good👍",
-            "rating": 5,
-            "updated": "2026-12-01T14:18:26",
-            "platform": "Android",
-            "store": "google_play"
-          },
-          {
-            "author": "Krish Veeraiyan",
-            "title": "5.0.9",
-            "text": "nice to see all movies and other things.",
-            "rating": 5,
-            "updated": "2026-12-01T11:30:35",
-            "platform": "Android",
-            "store": "google_play"
-          },
-          {
-            "author": "Str Pradeep",
-            "title": "5.0.9",
-            "text": "super",
-            "rating": 5,
-            "updated": "2026-12-01T11:28:12",
-            "platform": "Android",
-            "store": "google_play"
-          },
-          {
-            "author": "Anitha Krishnan",
-            "title": "5.0.9",
-            "text": "good",
-            "rating": 5,
-            "updated": "2026-12-01T09:16:29",
-            "platform": "Android",
-            "store": "google_play"
-          },
-          {
-            "author": "Swamy Bangaru",
-            "title": "5.0.9",
-            "text": "not bad",
-            "rating": 2,
-            "updated": "2026-12-01T06:28:26",
-            "platform": "Android",
-            "store": "google_play"
-          },
-          {
-            "author": "DAVALA KOTI",
-            "title": "6.0.6",
-            "text": "okay 👍",
-            "rating": 4,
-            "updated": "2026-12-01T04:53:51",
-            "platform": "Android",
-            "store": "google_play"
-          },
-          {
-            "author": "Hemasundar Reddy",
-            "title": "3.0.67",
-            "text": "Big shame on you guys. Extremely disappointed with the customer service and refund process. My refund has been pending for over 13 days with no resolution. Earlier, an executive explicitly confirmed that the refund was processed and would reflect in my account within 48 hours. When I followed up today, the support team completely contradicted that statement and gave a totally different excuse. Zero accountability and false promises. Please fix your refund system and stop misleading customers.",
-            "rating": 1,
-            "updated": "2026-12-01T03:05:27",
-            "platform": "Android",
-            "store": "google_play"
-          },
-          {
-            "author": "Jency Kalyan Raman",
-            "title": "5.0.9",
-            "text": "good",
-            "rating": 5,
-            "updated": "2026-12-01T01:41:20",
-            "platform": "Android",
-            "store": "google_play"
-          },
-          {
-            "author": "vasu deva",
-            "title": "5.0.9",
-            "text": "Too many ads while watching movie",
-            "rating": 2,
-            "updated": "2026-12-01T01:08:45",
-            "platform": "Android",
-            "store": "google_play"
           }
         ]
       }
@@ -1234,22 +1234,30 @@
         "country": "ph",
         "summary": {
           "raw": {
-            "isGameCenterEnabled": false,
             "artistViewUrl": "https://apps.apple.com/ph/developer/cignal-tv-inc/id675465914?uo=4",
             "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/c9/f6/81c9f679-868d-951c-f5b5-f5bf2eaa7bd4/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/60x60bb.jpg",
             "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/c9/f6/81c9f679-868d-951c-f5b5-f5bf2eaa7bd4/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.jpg",
+            "screenshotUrls": [
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/31/53/ab31538a-8744-4d60-ca9f-8f47854b83a5/5.5_inch-2.png/392x696bb.png",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/a5/0d/dea50d1e-763e-69fc-3518-e55630aeded0/5.5_inch-3.png/392x696bb.png",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/0a/df/9a0adf0d-c610-904b-533b-76e1d9929968/5.5_inch-4.png/392x696bb.png",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/bc/0a/0cbc0ab3-28fe-a7d3-ca52-7b441ef1d5f6/5.5_inch-5.png/392x696bb.png",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/d8/25/b0d8257b-017f-4e33-a1bd-d609f0e879da/5.5_inch-6.png/392x696bb.png",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/1d/9e/931d9e38-c00b-82c0-9d36-a21c8cee27eb/5.5_inch-7.png/392x696bb.png"
+            ],
+            "ipadScreenshotUrls": [
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/72/04/077204f9-8a4c-0ce5-dadc-235eb240a0af/13Inch-1.png/360x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/e6/8b/53e68bf8-07e7-a5be-16a7-cc8387de8b61/13Inch-2.png/360x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/6f/c7/556fc7dd-d8e5-93a3-ba45-148e0a631b34/13Inch-3.png/360x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/5f/4a/3a5f4af9-dbe4-c281-0a26-fe51ea85a9cf/13Inch-4.png/360x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/87/d2/c087d21c-0d9d-90b3-bccc-7d4a597ce845/13Inch-5.png/360x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/50/bc/0650bcf3-32f7-8b6d-3de2-b2c0ca561400/13Inch-6.png/360x480bb.jpg"
+            ],
+            "appletvScreenshotUrls": [],
+            "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/c9/f6/81c9f679-868d-951c-f5b5-f5bf2eaa7bd4/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg",
+            "isGameCenterEnabled": false,
             "features": [
               "iosUniversal"
-            ],
-            "advisories": [
-              "Infrequent/Mild Profanity or Crude Humour",
-              "Infrequent/Mild Medical/Treatment Information",
-              "Infrequent/Mild Mature/Suggestive Themes",
-              "Infrequent/Mild Sexual Content and Nudity",
-              "Infrequent/Mild Horror/Fear Themes",
-              "Infrequent/Mild Realistic Violence",
-              "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-              "Infrequent/Mild Cartoon or Fantasy Violence"
             ],
             "supportedDevices": [
               "iPhone5s-iPhone5s",
@@ -1385,68 +1393,60 @@
               "iPadMiniA20Pro-iPadMiniA20Pro",
               "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
             ],
+            "advisories": [
+              "Infrequent/Mild Profanity or Crude Humour",
+              "Infrequent/Mild Medical/Treatment Information",
+              "Infrequent/Mild Mature/Suggestive Themes",
+              "Infrequent/Mild Sexual Content and Nudity",
+              "Infrequent/Mild Horror/Fear Themes",
+              "Infrequent/Mild Realistic Violence",
+              "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+              "Infrequent/Mild Cartoon or Fantasy Violence"
+            ],
             "kind": "software",
-            "screenshotUrls": [
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/31/53/ab31538a-8744-4d60-ca9f-8f47854b83a5/5.5_inch-2.png/392x696bb.png",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/a5/0d/dea50d1e-763e-69fc-3518-e55630aeded0/5.5_inch-3.png/392x696bb.png",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/0a/df/9a0adf0d-c610-904b-533b-76e1d9929968/5.5_inch-4.png/392x696bb.png",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/bc/0a/0cbc0ab3-28fe-a7d3-ca52-7b441ef1d5f6/5.5_inch-5.png/392x696bb.png",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/d8/25/b0d8257b-017f-4e33-a1bd-d609f0e879da/5.5_inch-6.png/392x696bb.png",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/1d/9e/931d9e38-c00b-82c0-9d36-a21c8cee27eb/5.5_inch-7.png/392x696bb.png"
-            ],
-            "ipadScreenshotUrls": [
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/72/04/077204f9-8a4c-0ce5-dadc-235eb240a0af/13Inch-1.png/360x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/e6/8b/53e68bf8-07e7-a5be-16a7-cc8387de8b61/13Inch-2.png/360x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/6f/c7/556fc7dd-d8e5-93a3-ba45-148e0a631b34/13Inch-3.png/360x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/5f/4a/3a5f4af9-dbe4-c281-0a26-fe51ea85a9cf/13Inch-4.png/360x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/87/d2/c087d21c-0d9d-90b3-bccc-7d4a597ce845/13Inch-5.png/360x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/50/bc/0650bcf3-32f7-8b6d-3de2-b2c0ca561400/13Inch-6.png/360x480bb.jpg"
-            ],
-            "appletvScreenshotUrls": [],
-            "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/c9/f6/81c9f679-868d-951c-f5b5-f5bf2eaa7bd4/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg",
-            "releaseNotes": "- Now with live & on-demand sports, live TV channels, local & international news, movies & series, and original microdramas.",
-            "averageUserRating": 4.53695,
-            "trackCensoredName": "Cignal Play",
-            "trackViewUrl": "https://apps.apple.com/ph/app/cignal-play/id1673495447?uo=4",
-            "contentAdvisoryRating": "12+",
-            "artistId": 675465914,
-            "artistName": "Cignal TV, Inc.",
-            "genres": [
-              "Entertainment",
-              "Sports"
-            ],
-            "price": 0.0,
-            "isVppDeviceBasedLicensingEnabled": true,
-            "genreIds": [
-              "6016",
-              "6004"
-            ],
-            "trackId": 1673495447,
-            "trackName": "Cignal Play",
-            "sellerName": "Cignal TV, Inc.",
-            "releaseDate": "2023-06-22T07:00:00Z",
-            "minimumOsVersion": "15.0",
-            "currentVersionReleaseDate": "2026-12-08T05:20:52Z",
-            "version": "2.1.27.157",
-            "wrapperType": "software",
-            "currency": "PHP",
-            "description": "Cignal Play is the home of live sports, news, and entertainment in the Philippines—bringing live games, breaking news, live TV channels, movies, series, and exclusive content together in one powerful streaming experience.\n\nWatch the biggest sports leagues live, stay informed with local and international news, and enjoy a wide selection of live TV channels, blockbuster movies, binge-worthy series, and on-demand entertainment from Cignal.\n\nIt's your all-in-one streaming app that you can access wherever, whenever.\n\nKEY FEATURES:\n\n• LIVE & ON-DEMAND SPORTS THAT FILIPINOS LOVE – Stream live games, and sporting events from top local and international leagues such as PBA, UAAP, NCAA, PVL, NBA, FIBA, and more.\n\n• LOCAL & INTERNATIONAL NEWS – Stay up to date with breaking news, current affairs, and trusted coverage from leading local and global news networks.\n\n• LIVE TV CHANNELS – Access a wide range of live TV channels featuring news, movies, kids' shows, lifestyle, documentaries, and more.\n\n• ORIGINAL MICRODRAMAS - Discover short-form Filipino microdrama series, created for quick, on-the-go viewing.\n\n• MOVIES & SERIES ON DEMAND – Watch award-winning films, trending series, and exclusive content whenever you want.\n\n• ENHANCED SPORTS VIEWING EXPERIENCE – Enjoy extended pre-game and post-game coverage, interact with fellow fans as the games happen, and access exclusive sports shows and analysis.\n\nDownload Cignal Play and enjoy the best of sports, news, and entertainment—all in one place.\n\n\nTerms of Use: https://cignalplay.com/terms-and-conditions\nData Privacy:  https://cignalplay.com/data-privacy",
+            "averageUserRating": 4.53686,
             "sellerUrl": "http://www.cignal.tv",
+            "releaseNotes": "- Now with live & on-demand sports, live TV channels, local & international news, movies & series, and original microdramas.",
             "languageCodesISO2A": [
               "EN"
             ],
             "fileSizeBytes": "151546880",
             "formattedPrice": "Free",
-            "userRatingCountForCurrentVersion": 8999,
+            "userRatingCountForCurrentVersion": 9008,
             "trackContentRating": "12+",
-            "averageUserRatingForCurrentVersion": 4.53695,
+            "averageUserRatingForCurrentVersion": 4.53686,
+            "genres": [
+              "Entertainment",
+              "Sports"
+            ],
+            "artistId": 675465914,
+            "artistName": "Cignal TV, Inc.",
+            "price": 0.0,
             "bundleId": "tv.pilipinaslive.app",
+            "sellerName": "Cignal TV, Inc.",
+            "releaseDate": "2023-06-22T07:00:00Z",
+            "trackId": 1673495447,
+            "trackName": "Cignal Play",
+            "minimumOsVersion": "15.0",
             "primaryGenreName": "Entertainment",
             "primaryGenreId": 6016,
-            "userRatingCount": 8999
+            "currentVersionReleaseDate": "2026-12-08T05:20:52Z",
+            "version": "2.1.27.157",
+            "wrapperType": "software",
+            "currency": "PHP",
+            "description": "Cignal Play is the home of live sports, news, and entertainment in the Philippines—bringing live games, breaking news, live TV channels, movies, series, and exclusive content together in one powerful streaming experience.\n\nWatch the biggest sports leagues live, stay informed with local and international news, and enjoy a wide selection of live TV channels, blockbuster movies, binge-worthy series, and on-demand entertainment from Cignal.\n\nIt's your all-in-one streaming app that you can access wherever, whenever.\n\nKEY FEATURES:\n\n• LIVE & ON-DEMAND SPORTS THAT FILIPINOS LOVE – Stream live games, and sporting events from top local and international leagues such as PBA, UAAP, NCAA, PVL, NBA, FIBA, and more.\n\n• LOCAL & INTERNATIONAL NEWS – Stay up to date with breaking news, current affairs, and trusted coverage from leading local and global news networks.\n\n• LIVE TV CHANNELS – Access a wide range of live TV channels featuring news, movies, kids' shows, lifestyle, documentaries, and more.\n\n• ORIGINAL MICRODRAMAS - Discover short-form Filipino microdrama series, created for quick, on-the-go viewing.\n\n• MOVIES & SERIES ON DEMAND – Watch award-winning films, trending series, and exclusive content whenever you want.\n\n• ENHANCED SPORTS VIEWING EXPERIENCE – Enjoy extended pre-game and post-game coverage, interact with fellow fans as the games happen, and access exclusive sports shows and analysis.\n\nDownload Cignal Play and enjoy the best of sports, news, and entertainment—all in one place.\n\n\nTerms of Use: https://cignalplay.com/terms-and-conditions\nData Privacy:  https://cignalplay.com/data-privacy",
+            "trackCensoredName": "Cignal Play",
+            "trackViewUrl": "https://apps.apple.com/ph/app/cignal-play/id1673495447?uo=4",
+            "contentAdvisoryRating": "12+",
+            "genreIds": [
+              "6016",
+              "6004"
+            ],
+            "isVppDeviceBasedLicensingEnabled": true,
+            "userRatingCount": 9008
           },
-          "average_rating": 4.53695,
-          "rating_count": 8999,
+          "average_rating": 4.53686,
+          "rating_count": 9008,
           "version": "2.1.27.157",
           "current_version_release_date": "2026-12-08T05:20:52Z",
           "track_name": "Cignal Play",
@@ -1907,16 +1907,16 @@
             "summary": "Cignal Play is the home of live sports, news, & entertainment in the Philippines",
             "installs": "1,000,000+",
             "minInstalls": 1000000,
-            "realInstalls": 1305966,
-            "score": 4.602029,
-            "ratings": 36041,
-            "reviews": 1429,
+            "realInstalls": 1306426,
+            "score": 4.6,
+            "ratings": 36048,
+            "reviews": 1428,
             "histogram": [
-              1870,
-              429,
-              1235,
-              3096,
-              29406
+              1887,
+              428,
+              1233,
+              3110,
+              29385
             ],
             "price": 0,
             "free": true,
@@ -1983,14 +1983,32 @@
             "appId": "tv.pilipinalive.app",
             "url": "https://play.google.com/store/apps/details?id=tv.pilipinalive.app&hl=en&gl=ph"
           },
-          "average_rating": 4.602029,
-          "rating_count": 36041,
+          "average_rating": 4.6,
+          "rating_count": 36048,
           "version": "Varies with device",
           "installs": "1,000,000+",
           "title": "Cignal Play",
           "developer": "Cignal TV Inc"
         },
         "reviews": [
+          {
+            "author": "Daniel Macandog",
+            "title": "2.0.48",
+            "text": "I subscribed but cannot watch the live games. waste of money.",
+            "rating": 1,
+            "updated": "2026-12-08T01:24:52",
+            "platform": "Android",
+            "store": "google_play"
+          },
+          {
+            "author": "Faja Man",
+            "title": "2.0.48",
+            "text": "walang cartoon network dito sa bagong app tapos di pa pwede i-cast sa tv.",
+            "rating": 1,
+            "updated": "2026-12-07T15:50:18",
+            "platform": "Android",
+            "store": "google_play"
+          },
           {
             "author": "Rowin Espejo",
             "title": "1.0.56",
@@ -2422,24 +2440,6 @@
             "updated": "2026-10-11T06:23:25",
             "platform": "Android",
             "store": "google_play"
-          },
-          {
-            "author": "Eugene Balon",
-            "title": "1.0.56",
-            "text": "Highly Recommended!",
-            "rating": 5,
-            "updated": "2026-10-07T06:26:47",
-            "platform": "Android",
-            "store": "google_play"
-          },
-          {
-            "author": "Justine Delacruz",
-            "title": "2.0.48",
-            "text": "nice",
-            "rating": 5,
-            "updated": "2026-10-07T03:07:29",
-            "platform": "Android",
-            "store": "google_play"
           }
         ]
       }
@@ -2451,7 +2451,33 @@
         "country": "my",
         "summary": {
           "raw": {
+            "ipadScreenshotUrls": [
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/3d/33/4f3d33ab-f784-a5cf-9518-2ebdf2a2dd29/ios_ipad.13_2732x2048_F1.jpg/360x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/d6/03/e9d603af-d4ac-f76a-acc4-3abef0e93305/ios_ipad.13_2732x2048_F2.jpg/360x480bb.jpg"
+            ],
+            "appletvScreenshotUrls": [],
+            "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/52/6e/e2526e8c-6cb9-69a7-f1a0-bae84fefc2d5/AppIcon-Prod-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+            "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/52/6e/e2526e8c-6cb9-69a7-f1a0-bae84fefc2d5/AppIcon-Prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/52/6e/e2526e8c-6cb9-69a7-f1a0-bae84fefc2d5/AppIcon-Prod-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+            "artistViewUrl": "https://apps.apple.com/my/developer/telekom-malaysia-berhad/id627801664?uo=4",
+            "screenshotUrls": [
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/85/42/3b854258-fccb-281f-2a0c-88f60f3c141b/ios_6.9_1290x2796_f1.jpg/320x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/3f/cb/a93fcb1e-5866-7a17-a76b-2e60de3164f5/ios_6.9_1290x2796_f2.jpg/320x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/b1/fa/deb1fa4c-2920-01bb-51dc-e684af21ea05/ios_6.9_1290x2796_f3.jpg/320x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/2c/e6/eb2ce629-d1ec-f3b1-f4e7-c3c6d71b08e8/ios_6.9_1290x2796_f4.jpg/320x480bb.jpg"
+            ],
             "isGameCenterEnabled": false,
+            "advisories": [
+              "Infrequent/Mild Cartoon or Fantasy Violence",
+              "Infrequent/Mild Realistic Violence",
+              "Infrequent/Mild Horror/Fear Themes",
+              "Infrequent/Mild Profanity or Crude Humour",
+              "Infrequent/Mild Mature/Suggestive Themes"
+            ],
+            "kind": "software",
+            "features": [
+              "iosUniversal"
+            ],
             "supportedDevices": [
               "iPhone5s-iPhone5s",
               "iPadAir-iPadAir",
@@ -2586,42 +2612,26 @@
               "iPadMiniA20Pro-iPadMiniA20Pro",
               "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
             ],
-            "advisories": [
-              "Infrequent/Mild Cartoon or Fantasy Violence",
-              "Infrequent/Mild Realistic Violence",
-              "Infrequent/Mild Horror/Fear Themes",
-              "Infrequent/Mild Profanity or Crude Humour",
-              "Infrequent/Mild Mature/Suggestive Themes"
+            "averageUserRatingForCurrentVersion": 2.29093,
+            "averageUserRating": 2.29093,
+            "trackCensoredName": "Unifi TV 2.0",
+            "languageCodesISO2A": [
+              "EN"
             ],
-            "kind": "software",
-            "screenshotUrls": [
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/85/42/3b854258-fccb-281f-2a0c-88f60f3c141b/ios_6.9_1290x2796_f1.jpg/320x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/3f/cb/a93fcb1e-5866-7a17-a76b-2e60de3164f5/ios_6.9_1290x2796_f2.jpg/320x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/b1/fa/deb1fa4c-2920-01bb-51dc-e684af21ea05/ios_6.9_1290x2796_f3.jpg/320x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/2c/e6/eb2ce629-d1ec-f3b1-f4e7-c3c6d71b08e8/ios_6.9_1290x2796_f4.jpg/320x480bb.jpg"
-            ],
-            "ipadScreenshotUrls": [
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/3d/33/4f3d33ab-f784-a5cf-9518-2ebdf2a2dd29/ios_ipad.13_2732x2048_F1.jpg/360x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/d6/03/e9d603af-d4ac-f76a-acc4-3abef0e93305/ios_ipad.13_2732x2048_F2.jpg/360x480bb.jpg"
-            ],
-            "appletvScreenshotUrls": [],
-            "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/52/6e/e2526e8c-6cb9-69a7-f1a0-bae84fefc2d5/AppIcon-Prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-            "features": [
-              "iosUniversal"
-            ],
-            "artistViewUrl": "https://apps.apple.com/my/developer/telekom-malaysia-berhad/id627801664?uo=4",
-            "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/52/6e/e2526e8c-6cb9-69a7-f1a0-bae84fefc2d5/AppIcon-Prod-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/52/6e/e2526e8c-6cb9-69a7-f1a0-bae84fefc2d5/AppIcon-Prod-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+            "fileSizeBytes": "113252352",
+            "formattedPrice": "Free",
+            "contentAdvisoryRating": "12+",
+            "userRatingCountForCurrentVersion": 794,
+            "trackViewUrl": "https://apps.apple.com/my/app/unifi-tv-2-0/id6739202371?uo=4",
+            "trackContentRating": "12+",
+            "artistId": 627801664,
+            "artistName": "Telekom Malaysia Berhad",
             "genres": [
               "Entertainment",
               "Lifestyle"
             ],
             "price": 0.0,
             "bundleId": "com.tm.unifitv.mobile",
-            "releaseDate": "2025-07-02T07:00:00Z",
-            "minimumOsVersion": "15.1",
-            "trackId": 6739202371,
-            "trackName": "Unifi TV 2.0",
             "primaryGenreName": "Entertainment",
             "primaryGenreId": 6016,
             "sellerName": "Telekom Malaysia Berhad",
@@ -2629,30 +2639,20 @@
               "6016",
               "6012"
             ],
+            "releaseDate": "2025-07-02T07:00:00Z",
             "isVppDeviceBasedLicensingEnabled": true,
+            "minimumOsVersion": "15.1",
             "currentVersionReleaseDate": "2026-12-02T16:03:25Z",
             "releaseNotes": "Improvements and Bug fixes.",
             "version": "1.1.229",
             "wrapperType": "software",
             "currency": "MYR",
             "description": "Unifi TV app is home to live channels and 20 streaming apps like Netflix, Disney+ Hotstar, Max, Viu and more. FREE download, FREE registration – just use your mobile number (available for everyone in Malaysia!).​\n\nIf you’re a Unifi TV customer, link your Unifi TV account (example@iptv) to unlock all your entitlements.​\n\nHere are some of the perks you can enjoy:​\n- Enjoy sample basic channels with no strings attached. When you're ready for more, explore our attractive channel packs​\n- View and access your favourite shows & movies across all channels and streaming apps.​\n- Watch the latest blockbuster movies, fresh from the cinema, on U PICK​.\n- Create multiple profiles – because who likes their algorithms being messed up?​\n- Download on multiple devices – iPhone and iPad. (If your device isn't compatible, maybe it’s time for an upgrade? Just kidding!)​\n\nWhat to watch, you say? Here’s our award-winning list: ​\n- Blockbuster movies​\n- Exclusive Unifi TV Originals series & movies​\n- Express drama series & reality shows​\n- Live sports action​\n- Cartoons & animation​\n- Documentaries & lifestyle programmes​\n- 24/7 global news coverage​\n\nBest viewed over a Wi-Fi connection. Mobile operator charges may apply.​\nContent rights for the Unifi TV app are limited to use within Malaysia.​\n\nWe welcome any questions, comments or suggestions at help@unifi.com.my.​\nFollow Unifi on Facebook, Instagram, TikTok and X. Visit www.unifi.com.my/tv for the latest info and promotions.",
-            "languageCodesISO2A": [
-              "EN"
-            ],
-            "fileSizeBytes": "113252352",
-            "formattedPrice": "Free",
-            "userRatingCountForCurrentVersion": 794,
-            "trackContentRating": "12+",
-            "averageUserRating": 2.28752,
-            "averageUserRatingForCurrentVersion": 2.29093,
-            "trackCensoredName": "Unifi TV 2.0",
-            "trackViewUrl": "https://apps.apple.com/my/app/unifi-tv-2-0/id6739202371?uo=4",
-            "contentAdvisoryRating": "12+",
-            "artistId": 627801664,
-            "artistName": "Telekom Malaysia Berhad",
+            "trackId": 6739202371,
+            "trackName": "Unifi TV 2.0",
             "userRatingCount": 794
           },
-          "average_rating": 2.28752,
+          "average_rating": 2.29093,
           "rating_count": 794,
           "version": "1.1.229",
           "current_version_release_date": "2026-12-02T16:03:25Z",
@@ -3114,16 +3114,16 @@
             "summary": "The ONLY streaming app you need— now with live channels, apps and more!​",
             "installs": "1,000,000+",
             "minInstalls": 1000000,
-            "realInstalls": 1298186,
-            "score": 3.516,
-            "ratings": 2502,
-            "reviews": 1331,
+            "realInstalls": 1299196,
+            "score": 3.508,
+            "ratings": 2501,
+            "reviews": 1333,
             "histogram": [
               690,
               150,
               150,
-              200,
-              1310
+              220,
+              1290
             ],
             "price": 0,
             "free": true,
@@ -3176,8 +3176,8 @@
             "appId": "com.tm.unifitv.mobile",
             "url": "https://play.google.com/store/apps/details?id=com.tm.unifitv.mobile&hl=en&gl=my"
           },
-          "average_rating": 3.516,
-          "rating_count": 2502,
+          "average_rating": 3.508,
+          "rating_count": 2501,
           "version": "1.0.229",
           "installs": "1,000,000+",
           "title": "Unifi TV 2.0",
@@ -3645,9 +3645,9 @@
         "summary": {
           "raw": {
             "isGameCenterEnabled": false,
-            "artistViewUrl": "https://apps.apple.com/us/developer/univision-communications-inc/id353665653?uo=4",
-            "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/93/ca/a893caec-8019-a657-11e3-649198e84efa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/93/ca/a893caec-8019-a657-11e3-649198e84efa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+            "features": [
+              "iosUniversal"
+            ],
             "supportedDevices": [
               "iPhone5s-iPhone5s",
               "iPadAir-iPadAir",
@@ -3791,10 +3791,16 @@
               "Infrequent/Mild Sexual Content and Nudity"
             ],
             "kind": "software",
-            "features": [
-              "iosUniversal"
+            "artistViewUrl": "https://apps.apple.com/us/developer/univision-communications-inc/id353665653?uo=4",
+            "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/93/ca/a893caec-8019-a657-11e3-649198e84efa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/93/ca/a893caec-8019-a657-11e3-649198e84efa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+            "screenshotUrls": [
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/1f/d8/081fd8dd-687e-ed20-205a-9e595d73997c/Home_Page.jpg/320x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/18/c3/fb18c385-e77c-5760-d734-94069c3d4797/EPG_Page.jpg/320x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/89/40/818940c7-464c-8806-f30c-f786e416baed/Home_1__U00281_U0029.jpg/320x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/5a/fb/645afb6c-5f4b-8a97-da06-a1c57aaf64e3/My_Watchlist.jpg/320x480bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/d3/1b/07d31bf8-65d8-b914-5b7f-575442a894dc/TVE.jpg/320x480bb.jpg"
             ],
-            "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/93/ca/a893caec-8019-a657-11e3-649198e84efa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
             "ipadScreenshotUrls": [
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/0b/f6/b50bf61b-7050-3214-71c0-3607e853fa9d/Home.jpg/360x480bb.jpg",
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/02/b1/4602b1c7-4edf-0df3-cc86-abdb863ac87e/EPG.jpg/360x480bb.jpg",
@@ -3803,17 +3809,9 @@
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/98/a2/6e98a25b-2a0e-dd6c-a877-c781657644e7/TVE.jpg/360x480bb.jpg"
             ],
             "appletvScreenshotUrls": [],
-            "screenshotUrls": [
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/1f/d8/081fd8dd-687e-ed20-205a-9e595d73997c/Home_Page.jpg/320x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/18/c3/fb18c385-e77c-5760-d734-94069c3d4797/EPG_Page.jpg/320x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/89/40/818940c7-464c-8806-f30c-f786e416baed/Home_1__U00281_U0029.jpg/320x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/5a/fb/645afb6c-5f4b-8a97-da06-a1c57aaf64e3/My_Watchlist.jpg/320x480bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/d3/1b/07d31bf8-65d8-b914-5b7f-575442a894dc/TVE.jpg/320x480bb.jpg"
-            ],
-            "averageUserRating": 4.4432,
-            "trackCensoredName": "Univision App",
-            "trackViewUrl": "https://apps.apple.com/us/app/univision-app/id425226754?uo=4",
-            "contentAdvisoryRating": "12+",
+            "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/93/ca/a893caec-8019-a657-11e3-649198e84efa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+            "averageUserRatingForCurrentVersion": 4.44332,
+            "releaseNotes": "Our latest update includes general stability and bug fixes.\n\nStay tuned for more updates in the future!",
             "artistId": 353665653,
             "artistName": "Univision Communications Inc.",
             "genres": [
@@ -3821,25 +3819,26 @@
               "Lifestyle"
             ],
             "price": 0.0,
-            "sellerName": "Univision Communications Inc.",
             "minimumOsVersion": "15.6",
-            "trackName": "Univision App",
-            "trackId": 425226754,
-            "isVppDeviceBasedLicensingEnabled": true,
             "primaryGenreName": "Entertainment",
             "primaryGenreId": 6016,
+            "trackId": 425226754,
+            "trackName": "Univision App",
             "genreIds": [
               "6016",
               "6012"
             ],
+            "sellerName": "Univision Communications Inc.",
+            "isVppDeviceBasedLicensingEnabled": true,
             "currentVersionReleaseDate": "2026-09-11T16:24:34Z",
-            "releaseNotes": "Our latest update includes general stability and bug fixes.\n\nStay tuned for more updates in the future!",
             "version": "13.4.22(48.6)",
             "wrapperType": "software",
             "currency": "USD",
             "description": "THE BEST IN ENTERTAINMENT, NEWS AND SPORTS IN SPANISH\nAll the live programming of Univision and UniMás and more live and on demand at your fingertips. You can access the Univision app with most TV services, including Comcast Xfinity, DirecTV, Dish, Spectrum, AT&T, Verizon FIOS, and others. \n\n\nWatch your way\n• ​ If you missed your favorite shows on Univision, Unimás, Galavisión and TUDN, now you can watch them on demand, one day after they are broadcast.\n\n• Watch all the Univision channels already included in your cable package, including Univision, UniMás, TUDN, and Galavisión,  Noticias 24/7, Zona TUDN and Canal ViX\n\n• You can watch live and on demand at home or on your laptops.\n\n• Log in with your TV provider to get access to the entire catalog of live and on demand content\n\n• Watch live programming from up to three days ago using the automatic DVR feature.\n\n• Don't you have television service? Try a subscription to the Univision Now app.\n\nAccess all your favorite shows:\n• Current Novelas \n• Classic Novelas\n• El Gordo y la Flaca\n• Despierta America\n• Noticiero Univision\n\nExclusive rights to football matches\n• Liga MX\n• UEFA Champions League\n• Mexican and US National soccer teams",
-            "bundleId": "com.univision.iphone",
-            "sellerUrl": "http://www.tv.univision.com",
+            "averageUserRating": 4.4432,
+            "trackCensoredName": "Univision App",
+            "trackViewUrl": "https://apps.apple.com/us/app/univision-app/id425226754?uo=4",
+            "contentAdvisoryRating": "12+",
             "languageCodesISO2A": [
               "EN"
             ],
@@ -3847,7 +3846,8 @@
             "formattedPrice": "Free",
             "userRatingCountForCurrentVersion": 15950,
             "trackContentRating": "12+",
-            "averageUserRatingForCurrentVersion": 4.4432,
+            "sellerUrl": "http://www.tv.univision.com",
+            "bundleId": "com.univision.iphone",
             "releaseDate": "2011-04-02T01:53:09Z",
             "userRatingCount": 15950
           },
@@ -4313,16 +4313,16 @@
             "summary": "The best novels, news and football in Spanish included with your TV service",
             "installs": "1,000,000+",
             "minInstalls": 1000000,
-            "realInstalls": 4802295,
-            "score": 3.7078013,
+            "realInstalls": 4802961,
+            "score": 3.7134752,
             "ratings": 22137,
             "reviews": 5399,
             "histogram": [
-              5055,
+              5023,
               878,
               1130,
               3484,
-              11586
+              11617
             ],
             "price": 0,
             "free": true,
@@ -4384,7 +4384,7 @@
             "appId": "com.univision.android",
             "url": "https://play.google.com/store/apps/details?id=com.univision.android&hl=en&gl=us"
           },
-          "average_rating": 3.7078013,
+          "average_rating": 3.7134752,
           "rating_count": 22137,
           "version": "Varies with device",
           "installs": "1,000,000+",
@@ -4867,11 +4867,14 @@
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/f0/d8/55f0d82b-594e-d9f5-0b6f-43344d42e850/My_Watchlist.jpg/360x480bb.jpg"
             ],
             "appletvScreenshotUrls": [],
-            "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/46/64/0b4664bd-7642-37df-80a4-281acffa5edf/UnivisionNow_AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+            "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/a1/34/e3a13497-8614-cb95-2dd9-ebfc3adb0bd1/UnivisionNow_AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+            "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/a1/34/e3a13497-8614-cb95-2dd9-ebfc3adb0bd1/UnivisionNow_AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/a1/34/e3a13497-8614-cb95-2dd9-ebfc3adb0bd1/UnivisionNow_AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
             "artistViewUrl": "https://apps.apple.com/us/developer/univision-communications-inc/id353665653?uo=4",
-            "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/46/64/0b4664bd-7642-37df-80a4-281acffa5edf/UnivisionNow_AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/46/64/0b4664bd-7642-37df-80a4-281acffa5edf/UnivisionNow_AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
             "isGameCenterEnabled": false,
+            "features": [
+              "iosUniversal"
+            ],
             "supportedDevices": [
               "iPhone5s-iPhone5s",
               "iPadAir-iPadAir",
@@ -5007,63 +5010,60 @@
               "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
             ],
             "advisories": [
-              "Infrequent/Mild Realistic Violence",
-              "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+              "Infrequent/Mild Sexual Content and Nudity",
               "Infrequent/Mild Mature/Suggestive Themes",
-              "Infrequent/Mild Horror/Fear Themes",
               "Infrequent/Mild Medical/Treatment Information",
-              "Infrequent/Mild Simulated Gambling",
-              "Infrequent/Mild Sexual Content and Nudity"
+              "Infrequent/Mild Horror/Fear Themes",
+              "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+              "Infrequent/Mild Realistic Violence",
+              "Infrequent/Mild Simulated Gambling"
             ],
             "kind": "software",
-            "features": [
-              "iosUniversal"
-            ],
+            "averageUserRatingForCurrentVersion": 2.788,
             "sellerUrl": "http://www.univisionnow.com",
+            "averageUserRating": 2.788,
+            "trackCensoredName": "Univision Now",
             "languageCodesISO2A": [
               "EN"
             ],
-            "fileSizeBytes": "86759424",
+            "fileSizeBytes": "87910400",
             "formattedPrice": "Free",
-            "userRatingCountForCurrentVersion": 3749,
-            "averageUserRating": 2.78741,
-            "trackContentRating": "12+",
-            "averageUserRatingForCurrentVersion": 2.78741,
-            "trackCensoredName": "Univision Now",
-            "trackViewUrl": "https://apps.apple.com/us/app/univision-now/id1049321283?uo=4",
             "contentAdvisoryRating": "12+",
+            "userRatingCountForCurrentVersion": 3750,
+            "trackViewUrl": "https://apps.apple.com/us/app/univision-now/id1049321283?uo=4",
+            "trackContentRating": "12+",
             "releaseNotes": "Our latest update includes new features, general stability and bug fixes.\n\nStay tuned for more updates in the future!",
-            "artistName": "Univision Communications Inc.",
-            "bundleId": "com.univision.univisionnow",
             "artistId": 353665653,
-            "releaseDate": "2015-11-17T23:56:17Z",
-            "trackId": 1049321283,
-            "trackName": "Univision Now",
-            "genreIds": [
-              "6016",
-              "6012"
-            ],
-            "primaryGenreName": "Entertainment",
-            "primaryGenreId": 6016,
-            "sellerName": "Univision Communications Inc.",
-            "isVppDeviceBasedLicensingEnabled": true,
-            "currentVersionReleaseDate": "2026-11-04T16:57:05Z",
-            "version": "13.4.23(51.4)",
-            "wrapperType": "software",
-            "currency": "USD",
-            "description": "THE BEST OF ENTERTAINMENT, NEWS AND SPORTS IN SPANISH\n\n\nSubscribe to Univision Now to watch your favorite Univision and UniMás shows live and on demand for only $11.99 / month. Cancel at any time.\n\nWatch your way\n• Univision, UniMas, Noticias 24/7, Zona TUDN and Canal ViX live \n• Watch the latest episodes of the new Univision and UniMás shows the day after they air.\n• Watch live and on demand, at home or on the go.\n• Use any device, including TV or mobile, at home with Roku, Chromecast, and Apple TV.\n• Watch programming from up to three days ago with the automatic DVR feature.\n\nAccess all your favorite shows:\n• Current Novelas \n• Classic Novelas\n• El Gordo y la Flaca\n• Despierta América\n• Noticiero Univision\n\nExclusive rights to football matches\n• Liga MX\n• UEFA Champions League\n• Mexican and US National soccer teams\n\n\nTerms of Use: https://www.univisionnow.com/terms-of-use\n\nNot all programming is available.",
-            "minimumOsVersion": "15.6",
+            "artistName": "Univision Communications Inc.",
             "genres": [
               "Entertainment",
               "Lifestyle"
             ],
             "price": 0.0,
-            "userRatingCount": 3749
+            "bundleId": "com.univision.univisionnow",
+            "primaryGenreName": "Entertainment",
+            "primaryGenreId": 6016,
+            "releaseDate": "2015-11-17T23:56:17Z",
+            "isVppDeviceBasedLicensingEnabled": true,
+            "genreIds": [
+              "6016",
+              "6012"
+            ],
+            "trackId": 1049321283,
+            "trackName": "Univision Now",
+            "sellerName": "Univision Communications Inc.",
+            "minimumOsVersion": "15.6",
+            "currentVersionReleaseDate": "2026-12-09T12:19:51Z",
+            "version": "13.4.25 (54)",
+            "wrapperType": "software",
+            "currency": "USD",
+            "description": "THE BEST OF ENTERTAINMENT, NEWS AND SPORTS IN SPANISH\n\n\nSubscribe to Univision Now to watch your favorite Univision and UniMás shows live and on demand for only $11.99 / month. Cancel at any time.\n\nWatch your way\n• Univision, UniMas, Noticias 24/7, Zona TUDN and Canal ViX live \n• Watch the latest episodes of the new Univision and UniMás shows the day after they air.\n• Watch live and on demand, at home or on the go.\n• Use any device, including TV or mobile, at home with Roku, Chromecast, and Apple TV.\n• Watch programming from up to three days ago with the automatic DVR feature.\n\nAccess all your favorite shows:\n• Current Novelas \n• Classic Novelas\n• El Gordo y la Flaca\n• Despierta América\n• Noticiero Univision\n\nExclusive rights to football matches\n• Liga MX\n• UEFA Champions League\n• Mexican and US National soccer teams\n\n\nTerms of Use: https://www.univisionnow.com/terms-of-use\n\nNot all programming is available.",
+            "userRatingCount": 3750
           },
-          "average_rating": 2.78741,
-          "rating_count": 3749,
-          "version": "13.4.23(51.4)",
-          "current_version_release_date": "2026-11-04T16:57:05Z",
+          "average_rating": 2.788,
+          "rating_count": 3750,
+          "version": "13.4.25 (54)",
+          "current_version_release_date": "2026-12-09T12:19:51Z",
           "track_name": "Univision Now",
           "bundle_id": "com.univision.univisionnow"
         },
@@ -5522,16 +5522,16 @@
             "summary": "Univision y UniMás live and on demand without cable",
             "installs": "5,000,000+",
             "minInstalls": 5000000,
-            "realInstalls": 5583426,
+            "realInstalls": 5583729,
             "score": 3.5018868,
-            "ratings": 32155,
+            "ratings": 32154,
             "reviews": 10369,
             "histogram": [
-              9776,
+              9775,
               1386,
               1386,
               2131,
-              17472
+              17471
             ],
             "price": 0,
             "free": true,
@@ -5594,7 +5594,7 @@
             "url": "https://play.google.com/store/apps/details?id=com.univision.univisionnow&hl=en&gl=us"
           },
           "average_rating": 3.5018868,
-          "rating_count": 32155,
+          "rating_count": 32154,
           "version": "Varies with device",
           "installs": "5,000,000+",
           "title": "Univision Now: Live TV",
@@ -6065,6 +6065,37 @@
             "features": [
               "iosUniversal"
             ],
+            "advisories": [
+              "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+              "Infrequent/Mild Mature/Suggestive Themes",
+              "Infrequent/Mild Horror/Fear Themes",
+              "Infrequent/Mild Sexual Content and Nudity",
+              "Infrequent/Mild Profanity or Crude Humor",
+              "Infrequent/Mild Realistic Violence"
+            ],
+            "kind": "software",
+            "screenshotUrls": [
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/86/89/b5868980-ad05-4f3a-8a4e-6db1b5e1f97c/iPhone-1242x2208-7-LATAM.jpg/392x696bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/42/a0/f742a011-5eed-83ff-2126-6e6aed152983/iPhone-1242x2208-2-LATAM.jpg/392x696bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/00/51/bc0051c3-59bf-8515-0eb1-44290cf417df/iPhone-1242x2208-5-LATAM.jpg/392x696bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/3b/19/3b3b197f-476f-d0b0-21fe-011fcc75dcc0/iPhone-1242x2208-1-LATAM.jpg/392x696bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/03/c9/5f03c9a0-5b6c-beb9-0196-1757beae1e89/iPhone-1242x2208-6-LATAM.jpg/392x696bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/26/ac/6026ac6e-db24-3e3b-1e3e-04451d0c1e37/iPhone-1242x2208-3-LATAM.jpg/392x696bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/c6/09/8bc609b4-dc0d-baff-c3ee-fc04e4e54af9/iPhone-1242x2208-4-LATAM.jpg/392x696bb.jpg"
+            ],
+            "ipadScreenshotUrls": [
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/96/04/69960452-db06-1543-d0d7-d548b1c46af0/377a42ba-8bd3-4979-b920-a27ab3cbec7e_iPad-2048x2732-1-US.jpg/576x768bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/62/e8/cf62e882-639d-6c63-470f-3afd34088642/dfc82611-001c-4b92-88c7-e16025f5b83e_iPad-2048x2732-2-US.jpg/576x768bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/43/47/a0434756-e5c9-14a2-e5ec-eb936403b977/5e9f8b0d-fe24-485f-aae5-f1951089834b_iPad-2048x2732-3-US.jpg/576x768bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/62/1b/de621b4f-0633-3827-e0a8-b21e24f43000/8c8bca7a-4d88-40d0-82e6-bf09b7f64a1a_iPad-2048x2732-4-US.jpg/576x768bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/d0/02/05d00284-0e93-e866-78b7-6f00c545f9da/0d3e9ac8-92fb-43e5-9f0f-c3556039019f_iPad-2048x2732-5-US.jpg/576x768bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/c8/fd/d6c8fd1f-bb80-b6ca-5a15-9c92103a13e2/fe61cce8-778b-4d85-86b9-a2e19e07f82e_iPad-2048x2732-6-US.jpg/576x768bb.jpg"
+            ],
+            "appletvScreenshotUrls": [],
+            "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/f1/d6/bef1d6c2-ef03-0a2a-6867-cf3c0c38400d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+            "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/f1/d6/bef1d6c2-ef03-0a2a-6867-cf3c0c38400d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/f1/d6/bef1d6c2-ef03-0a2a-6867-cf3c0c38400d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+            "artistViewUrl": "https://apps.apple.com/us/developer/canela-media-inc/id1507429167?uo=4",
             "supportedDevices": [
               "iPhone5s-iPhone5s",
               "iPadAir-iPadAir",
@@ -6199,87 +6230,65 @@
               "iPadMiniA20Pro-iPadMiniA20Pro",
               "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
             ],
-            "advisories": [
-              "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-              "Infrequent/Mild Mature/Suggestive Themes",
-              "Infrequent/Mild Horror/Fear Themes",
-              "Infrequent/Mild Sexual Content and Nudity",
-              "Infrequent/Mild Profanity or Crude Humor",
-              "Infrequent/Mild Realistic Violence"
-            ],
-            "kind": "software",
-            "screenshotUrls": [
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/86/89/b5868980-ad05-4f3a-8a4e-6db1b5e1f97c/iPhone-1242x2208-7-LATAM.jpg/392x696bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/42/a0/f742a011-5eed-83ff-2126-6e6aed152983/iPhone-1242x2208-2-LATAM.jpg/392x696bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/00/51/bc0051c3-59bf-8515-0eb1-44290cf417df/iPhone-1242x2208-5-LATAM.jpg/392x696bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/3b/19/3b3b197f-476f-d0b0-21fe-011fcc75dcc0/iPhone-1242x2208-1-LATAM.jpg/392x696bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/03/c9/5f03c9a0-5b6c-beb9-0196-1757beae1e89/iPhone-1242x2208-6-LATAM.jpg/392x696bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/26/ac/6026ac6e-db24-3e3b-1e3e-04451d0c1e37/iPhone-1242x2208-3-LATAM.jpg/392x696bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/c6/09/8bc609b4-dc0d-baff-c3ee-fc04e4e54af9/iPhone-1242x2208-4-LATAM.jpg/392x696bb.jpg"
-            ],
-            "ipadScreenshotUrls": [
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/96/04/69960452-db06-1543-d0d7-d548b1c46af0/377a42ba-8bd3-4979-b920-a27ab3cbec7e_iPad-2048x2732-1-US.jpg/576x768bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/62/e8/cf62e882-639d-6c63-470f-3afd34088642/dfc82611-001c-4b92-88c7-e16025f5b83e_iPad-2048x2732-2-US.jpg/576x768bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/43/47/a0434756-e5c9-14a2-e5ec-eb936403b977/5e9f8b0d-fe24-485f-aae5-f1951089834b_iPad-2048x2732-3-US.jpg/576x768bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/62/1b/de621b4f-0633-3827-e0a8-b21e24f43000/8c8bca7a-4d88-40d0-82e6-bf09b7f64a1a_iPad-2048x2732-4-US.jpg/576x768bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/d0/02/05d00284-0e93-e866-78b7-6f00c545f9da/0d3e9ac8-92fb-43e5-9f0f-c3556039019f_iPad-2048x2732-5-US.jpg/576x768bb.jpg",
-              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/c8/fd/d6c8fd1f-bb80-b6ca-5a15-9c92103a13e2/fe61cce8-778b-4d85-86b9-a2e19e07f82e_iPad-2048x2732-6-US.jpg/576x768bb.jpg"
-            ],
-            "appletvScreenshotUrls": [],
-            "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/f1/d6/bef1d6c2-ef03-0a2a-6867-cf3c0c38400d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-            "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/f1/d6/bef1d6c2-ef03-0a2a-6867-cf3c0c38400d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/f1/d6/bef1d6c2-ef03-0a2a-6867-cf3c0c38400d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-            "artistViewUrl": "https://apps.apple.com/us/developer/canela-media-inc/id1507429167?uo=4",
             "releaseNotes": "Canela.TV offers you the best free entertainment, wherever and whenever.\n\nMicro-Series are here! \nDiscover a new way to watch your favorite stories: short episodes just a few minutes long, packed with drama, romance, suspense, and unexpected twists.\n\n• Vertical format made for your phone\n• Quick episodes that fit any moment of your day\n• Get hooked and binge an entire series in minutes\n\nFind the new Micro-Series section on your home screen and start watching.\nThis update also includes performance improvements and bug fixes.",
             "artistId": 1507429167,
             "artistName": "Canela Media, Inc.",
-            "genres": [
-              "Entertainment",
-              "Lifestyle"
-            ],
             "price": 0.0,
             "bundleId": "com.canela.ott",
+            "minimumOsVersion": "14.0",
             "trackName": "Canela.TV - Series y Películas",
             "trackId": 1507429168,
-            "isVppDeviceBasedLicensingEnabled": true,
-            "minimumOsVersion": "14.0",
             "genreIds": [
               "6016",
               "6012"
             ],
+            "releaseDate": "2020-05-02T07:00:00Z",
             "primaryGenreName": "Entertainment",
             "primaryGenreId": 6016,
+            "sellerName": "Canela Media, Inc.",
+            "isVppDeviceBasedLicensingEnabled": true,
             "currentVersionReleaseDate": "2026-11-25T07:02:08Z",
             "version": "16.9",
             "wrapperType": "software",
             "currency": "USD",
             "description": "Canela.TV es tu aplicación de televisión en español. Disfruta de una amplia variedad de entretenimiento para toda la familia y un programa de lealtad donde ganas puntos viendo tus shows favoritos. Disponible ¡SIEMPRE GRATIS!\n \nMás de 35,000 horas de contenido, incluyendo: series originales, telenovelas icónicas, películas de Hollywood, clásicos del Cine de Oro, telenovelas turcas y brasileñas, programas diarios de entretenimiento, estilo de vida, deportes y noticias. Además, secciones dedicadas a música, deportes y contenido infantil para toda la familia.\n\nCLUB CANELA es el programa de lealtad de Canela.TV donde ganas puntos viendo tu contenido favorito y puedes cambiarlos por recompesas. Siempre es gratis, solo necesitas crear tu perfil e iniciar sesión para comenzar a ganar puntos desde la app de la TV, móvil o sitio web. Ganas 5 puntos por cada 5 minutos de contenido consecutivo. Mientras más veas e interactúes con Canela.TV, más puntos ganas.\n \nSERIES ORIGINALES de todos los géneros, incluyendo Secretos de Villanas y Secretos de las Indomables, con la participación de estrellas icónicas de la televisión como Gaby Spanic, Laura Zapata, Cynthia Klitbo, Aylin Mujica, Sabine Moussier, Geraldine Bazán, Sarah Mintz, Yuri, Alicia Machado, Ninel Conde, Amara ‘La Negra’, Patricia Manterola y Zuleyka Rivera.\n \nCANALES EN VIVO siempre disponibles y dedicados a diferentes géneros y entretenimiento, seguro encuentras un canal para ti.\n \nPELÍCULAS Originales como Mi Perfecto Ex con Marjorie de Sousa y Mark Tacher; Cazadoras de Millonarios con Alicia Machado y Sherlyn. Clásicos del Cine de Oro como La Devoradora con María Félix; Me He de Comer Esa Tuna con Jorge Negrete; y Sor Tequila con La India María. Y lo mejor de Hollywood para todos los gustos: acción, comedia, romance, drama y más.\n \nTELENOVELAS desde las que marcaron toda una época hasta los más recientes éxitos. Novelas Turcas como Hercai, Infieles, El Secreto de Feriha y Me Robó Mi Vida, y telenovelas latinas como: Mirada de Mujer, Gata Salvaje y Eva Luna.\n \nCANELA MUSIC con videos musicales, shows originales, entrevistas y mixtapes seleccionados con los mejores videos de la música latina.\n \nCANELA DEPORTES te trae los mejores análisis deportivos con 100% Futbol y El Dugout; Historias de Leyendas y One on One, con entrevistas a grandes figuras como el Pibe Valderrama, Óscar Córdoba, Javier Zanetti y más. Además, disfruta de MASL y canales en vivo.\n \nCANELA KIDS te ofrece contenido infantil y 100% en español. Disfruta shows originales como Plaza Aventuras, SúperEllas y StoryBook, además de éxitos donde los pequeños aprenden jugando, como Barbie Dreamtopia, El Mundo de Ryan, Hola Romi y Love Diana.\n \n¿Qué puedes hacer dentro de Canela.TV?\n \n- Disfrutar de todo el contenido disponible con acceso 100% gratuito.\n- Filtrar contenido para encontrar justo lo que quieres ver.\n- Recibir notificaciones personalizadas para seguir descubriendo más entretenimiento.\n- Recibir recomendaciones personalizadas alineadas a tus gustos.\n- Guardar tu contenido favorito.\n- Recibir acceso anticipado a contenido exclusivo.\n- Controlar el acceso a contenido que ven tus hijos.\n- Si eres parte de Club Canela, podrás ganar puntos por ver tu contenido favorito, que puedes cambiar por contenido exclusivo, entradas a sorteos y nuevas sorpresas todo el tiempo; además podrás completar divertidos retos y trivias que te harán ganar puntos extras.\n \nEl mejor entretenimiento en español en un solo lugar. ¡Descarga la app ahora!\n \nCanela.TV - Televisión gratis y en español\nMás información en https://www.canela.tv",
-            "sellerUrl": "https://www.canela.tv",
-            "averageUserRatingForCurrentVersion": 4.75289,
-            "averageUserRating": 4.75289,
-            "formattedPrice": "Free",
+            "averageUserRatingForCurrentVersion": 4.75281,
+            "averageUserRating": 4.75281,
             "trackCensoredName": "Canela.TV - Series y Películas",
             "languageCodesISO2A": [
               "EN",
               "ES"
             ],
             "fileSizeBytes": "130571264",
+            "formattedPrice": "Free",
             "contentAdvisoryRating": "17+",
-            "userRatingCountForCurrentVersion": 43439,
+            "userRatingCountForCurrentVersion": 43452,
             "trackViewUrl": "https://apps.apple.com/us/app/canela-tv-series-y-pel%C3%ADculas/id1507429168?uo=4",
             "trackContentRating": "17+",
-            "sellerName": "Canela Media, Inc.",
-            "releaseDate": "2020-05-02T07:00:00Z",
-            "userRatingCount": 43439
+            "sellerUrl": "https://www.canela.tv",
+            "genres": [
+              "Entertainment",
+              "Lifestyle"
+            ],
+            "userRatingCount": 43452
           },
-          "average_rating": 4.75289,
-          "rating_count": 43439,
+          "average_rating": 4.75281,
+          "rating_count": 43452,
           "version": "16.9",
           "current_version_release_date": "2026-11-25T07:02:08Z",
           "track_name": "Canela.TV - Series y Películas",
           "bundle_id": "com.canela.ott"
         },
         "reviews": [
+          {
+            "author": "Jessma2381",
+            "title": "Demasiados anuncios",
+            "text": "Entiendo que el servicio es gratis y por eso los anuncios son importantes. Pero son los mismos una y otra vez. Casi siempre 8… es mucho.",
+            "rating": 3,
+            "updated": "2026-12-02T18:10:51-07:00",
+            "platform": "iOS",
+            "store": "apple"
+          },
           {
             "author": "Martha Pati",
             "title": "Novelas",
@@ -6711,15 +6720,6 @@
             "updated": "2025-07-25T03:43:18-07:00",
             "platform": "iOS",
             "store": "apple"
-          },
-          {
-            "author": "Lisa Baque",
-            "title": "Love it",
-            "text": "Love it",
-            "rating": 5,
-            "updated": "2025-07-17T20:05:30-07:00",
-            "platform": "iOS",
-            "store": "apple"
           }
         ]
       },
@@ -6734,16 +6734,16 @@
             "summary": "Entretenimiento gratis en español: Series, películas, novelas, deportes y más",
             "installs": "10,000,000+",
             "minInstalls": 10000000,
-            "realInstalls": 21443766,
-            "score": 4.255,
-            "ratings": 14719,
+            "realInstalls": 21445113,
+            "score": 4.2587066,
+            "ratings": 14722,
             "reviews": 791,
             "histogram": [
-              1913,
-              513,
-              513,
-              733,
-              11031
+              1904,
+              512,
+              512,
+              732,
+              11059
             ],
             "price": 0,
             "free": true,
@@ -6807,8 +6807,8 @@
             "appId": "com.canela.ott",
             "url": "https://play.google.com/store/apps/details?id=com.canela.ott&hl=en&gl=us"
           },
-          "average_rating": 4.255,
-          "rating_count": 14719,
+          "average_rating": 4.2587066,
+          "rating_count": 14722,
           "version": "16.8",
           "installs": "10,000,000+",
           "title": "Canela.TV - Series y Películas",
@@ -7289,16 +7289,16 @@
             "summary": "Play your daily dose of awesome entertainment anywhere you go.",
             "installs": "1,000,000+",
             "minInstalls": 1000000,
-            "realInstalls": 1482121,
-            "score": 4.6123524,
-            "ratings": 22804,
+            "realInstalls": 1482135,
+            "score": 4.612182,
+            "ratings": 22803,
             "reviews": 3261,
             "histogram": [
-              1107,
-              348,
+              1108,
+              349,
               828,
               1697,
-              18818
+              18815
             ],
             "price": 0,
             "free": true,
@@ -7357,8 +7357,8 @@
             "appId": "tv.cignal.cignalplay",
             "url": "https://play.google.com/store/apps/details?id=tv.cignal.cignalplay&hl=en&gl=ph"
           },
-          "average_rating": 4.6123524,
-          "rating_count": 22804,
+          "average_rating": 4.612182,
+          "rating_count": 22803,
           "version": "Varies with device",
           "installs": "1,000,000+",
           "title": "Cignal Play",

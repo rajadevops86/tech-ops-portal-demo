@@ -1,18 +1,23 @@
 {
-  "generated_utc": "2026-12-08T12:35:55.256553+00:00",
+  "generated_utc": "2026-12-09T13:56:09.888800+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52723
+        "rating": 4.52721
       },
       "android": {
-        "rating": 4.4237413
+        "rating": 4.4236484
       },
       "sentiment": {
-        "score": 0.584,
+        "score": 0.575,
         "scoreDelta": 0,
         "topPositive": [
+          {
+            "text": "Must use app for Tamil and Telugu content. Best App.",
+            "rating": 5,
+            "platform": "iOS"
+          },
           {
             "text": "superb",
             "rating": 5,
@@ -22,23 +27,18 @@
             "text": "Very good",
             "rating": 5,
             "platform": "iOS"
-          },
-          {
-            "text": "very good",
-            "rating": 5,
-            "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "Paid for 4k quality with aha Gold but video literally plays at 720p. Disappointed....",
-            "rating": 2,
-            "platform": "Android"
-          },
-          {
             "text": "Even after paying subscription ads pop up, it’s annoying as hell",
             "rating": 1,
             "platform": "iOS"
+          },
+          {
+            "text": "update subscription but not work very bad app",
+            "rating": 1,
+            "platform": "Android"
           },
           {
             "text": "All are very boring",
@@ -56,15 +56,15 @@
             "trend": "worsening"
           },
           {
-            "label": "slow",
-            "trend": "worsening"
-          },
-          {
             "label": "buffer",
             "trend": "steady"
           },
           {
             "label": "crash",
+            "trend": "steady"
+          },
+          {
+            "label": "slow",
             "trend": "steady"
           }
         ]
@@ -73,13 +73,13 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53695
+        "rating": 4.53686
       },
       "android": {
-        "rating": 4.602029
+        "rating": 4.6
       },
       "sentiment": {
-        "score": 0.552,
+        "score": 0.548,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -142,10 +142,10 @@
     {
       "appName": "Unifi TV 2.0",
       "ios": {
-        "rating": 2.28752
+        "rating": 2.29093
       },
       "android": {
-        "rating": 3.516
+        "rating": 3.508
       },
       "sentiment": {
         "score": 0.521,
@@ -214,7 +214,7 @@
         "rating": 4.4432
       },
       "android": {
-        "rating": 3.7078013
+        "rating": 3.7134752
       },
       "sentiment": {
         "score": 0.492,
@@ -280,7 +280,7 @@
     {
       "appName": "Univision Now",
       "ios": {
-        "rating": 2.78741
+        "rating": 2.788
       },
       "android": {
         "rating": 3.5018868
@@ -349,13 +349,13 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75289
+        "rating": 4.75281
       },
       "android": {
-        "rating": 4.255
+        "rating": 4.2587066
       },
       "sentiment": {
-        "score": 0.58,
+        "score": 0.578,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -417,7 +417,7 @@
         "rating": 0
       },
       "android": {
-        "rating": 4.6123524
+        "rating": 4.612182
       },
       "sentiment": {
         "score": 0.615,
