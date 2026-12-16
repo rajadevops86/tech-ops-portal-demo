@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T20:59:16.978334+00:00",
+  "generated_utc": "2026-12-16T12:59:27.204388+00:00",
   "apps": [
     {
       "appName": "Aha",
@@ -7,10 +7,10 @@
         "rating": 4.52722
       },
       "android": {
-        "rating": 4.423622
+        "rating": 4.423866
       },
       "sentiment": {
-        "score": 0.604,
+        "score": 0.603,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -48,11 +48,11 @@
         ],
         "drivers": [
           {
-            "label": "login",
+            "label": "ads",
             "trend": "worsening"
           },
           {
-            "label": "ads",
+            "label": "login",
             "trend": "worsening"
           },
           {
@@ -76,10 +76,10 @@
         "rating": 4.53735
       },
       "android": {
-        "rating": 4.5959415
+        "rating": 4.59432
       },
       "sentiment": {
-        "score": 0.544,
+        "score": 0.542,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -145,43 +145,43 @@
         "rating": 2.30113
       },
       "android": {
-        "rating": 3.5179284
+        "rating": 3.5177865
       },
       "sentiment": {
-        "score": 0.522,
+        "score": 0.519,
         "scoreDelta": 0,
         "topPositive": [
-          {
-            "text": "Best App for FIFA",
-            "rating": 5,
-            "platform": "iOS"
-          },
           {
             "text": "Excellent",
             "rating": 5,
             "platform": "Android"
           },
           {
-            "text": "Very good",
+            "text": "good",
+            "rating": 3,
+            "platform": "Android"
+          },
+          {
+            "text": "thank you for my reviews !!!!!!! 🍃🌇🌃⏰🏕️clade team will love astro go app and the most important watch the creature cases and my favourites channels cbeebies nick jr nickelodeon & moonbug kids",
             "rating": 5,
-            "platform": "iOS"
+            "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "Subscribed to watch Fifa 2026, and the channel just doesn't load, infinity loading indicator. Very disappointing given that I paid for this...",
+            "text": "lately the playback button are error, sometimes it rewind by itself when i am watching movie or what ever, it's been annoyed too much.PLEASE FIX IT ASAP OR I WILL UNINSTALL IT.",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "Terrible experience on TV because of the lag and the interface. Badly optimised. Fix this.",
+            "text": "Winner of the worst service. You call me to upgrade the plan I've been using and I agree. What did I get? I can't streaming the new plan, keeps asking me to Activate, didn't know how to activate and when I contacted you hardly to reach you. No chance I'll unsubscribe.",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "Unfriendly, the worst authentication",
+            "text": "Cannot log in even after clearing cache and reinstall. This was included in my fibre broadband. For years paid the extra monthly RM30 yet cannot access. terrible",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           }
         ],
         "drivers": [
@@ -191,11 +191,11 @@
           },
           {
             "label": "crash",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "stream",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "update",
@@ -214,10 +214,10 @@
         "rating": 4.44334
       },
       "android": {
-        "rating": 3.71266
+        "rating": 3.7083926
       },
       "sentiment": {
-        "score": 0.492,
+        "score": 0.5,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -238,9 +238,9 @@
         ],
         "topNegative": [
           {
-            "text": "TERRIBLE I connected my cable account and it is still saying I can’t watch on the app but when I connect on the Univision website it works. It did also work before. FIX YOUR APP",
+            "text": "Cannot connect if I'm streaming through YouTube TV. stupid",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
             "text": "Univision Now 2.0, Terrible 1/10",
@@ -255,23 +255,15 @@
         ],
         "drivers": [
           {
-            "label": "ads",
-            "trend": "worsening"
-          },
-          {
             "label": "stream",
-            "trend": "worsening"
-          },
-          {
-            "label": "update",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "crash",
             "trend": "steady"
           },
           {
-            "label": "login",
+            "label": "ads",
             "trend": "steady"
           }
         ]
