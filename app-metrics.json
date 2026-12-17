@@ -1,23 +1,18 @@
 {
-  "generated_utc": "2026-12-16T12:59:27.204388+00:00",
+  "generated_utc": "2026-12-17T07:55:03.588787+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52722
+        "rating": 4.52712
       },
       "android": {
-        "rating": 4.423866
+        "rating": 4.4240756
       },
       "sentiment": {
-        "score": 0.603,
+        "score": 0.728,
         "scoreDelta": 0,
         "topPositive": [
-          {
-            "text": "Must use app for Tamil and Telugu content. Best App.",
-            "rating": 5,
-            "platform": "iOS"
-          },
           {
             "text": "Best experience",
             "rating": 5,
@@ -27,44 +22,33 @@
             "text": "best with affordable cost",
             "rating": 5,
             "platform": "Android"
+          },
+          {
+            "text": "Very good",
+            "rating": 5,
+            "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "Even after paying subscription ads pop up, it’s annoying as hell",
-            "rating": 1,
-            "platform": "iOS"
-          },
-          {
-            "text": "very very bad app bahut fraud ismein dinochalam",
+            "text": "poor",
             "rating": 1,
             "platform": "Android"
           },
           {
-            "text": "All are very boring",
+            "text": "worst adds very frequently",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
+          },
+          {
+            "text": "no new movies,, boring episodes",
+            "rating": 1,
+            "platform": "Android"
           }
         ],
         "drivers": [
           {
             "label": "ads",
-            "trend": "worsening"
-          },
-          {
-            "label": "login",
-            "trend": "worsening"
-          },
-          {
-            "label": "buffer",
-            "trend": "steady"
-          },
-          {
-            "label": "crash",
-            "trend": "steady"
-          },
-          {
-            "label": "slow",
             "trend": "steady"
           }
         ]
@@ -73,13 +57,13 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53735
+        "rating": 4.53793
       },
       "android": {
-        "rating": 4.59432
+        "rating": 4.5945625
       },
       "sentiment": {
-        "score": 0.542,
+        "score": 0.574,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -100,14 +84,14 @@
         ],
         "topNegative": [
           {
-            "text": "I will not recommend this application to someone, it always need to UPGRADE your SUBSCRIPTION before watching an NBA game, additionally there's no replay. I am disappointed, as I expected to watch NBA game after its scheduled time. Unfortunately, you didn't meet my expectation.",
-            "rating": 1,
+            "text": "This app is network replying app.. When im connection wifi.. The app cannot play the game.. But when i Transfer to Wifi connection.. It works.. 20% Rating",
+            "rating": 2,
             "platform": "Android"
           },
           {
-            "text": "I just subscribed but can't access the game that I wanted to watch!",
+            "text": "I will not recommend this application to someone, it always need to UPGRADE your SUBSCRIPTION before watching an NBA game, additionally there's no replay. I am disappointed, as I expected to watch NBA game after its scheduled time. Unfortunately, you didn't meet my expectation.",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
             "text": "useless",
@@ -121,18 +105,6 @@
             "trend": "worsening"
           },
           {
-            "label": "update",
-            "trend": "steady"
-          },
-          {
-            "label": "crash",
-            "trend": "steady"
-          },
-          {
-            "label": "login",
-            "trend": "steady"
-          },
-          {
             "label": "ads",
             "trend": "steady"
           }
@@ -142,13 +114,13 @@
     {
       "appName": "Unifi TV 2.0",
       "ios": {
-        "rating": 2.30113
+        "rating": 2.30663
       },
       "android": {
-        "rating": 3.5177865
+        "rating": 3.5396826
       },
       "sentiment": {
-        "score": 0.519,
+        "score": 0.523,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -272,13 +244,13 @@
     {
       "appName": "Univision Now",
       "ios": {
-        "rating": 2.78785
+        "rating": 2.78764
       },
       "android": {
-        "rating": 3.4975424
+        "rating": 3.4937124
       },
       "sentiment": {
-        "score": 0.488,
+        "score": 0.509,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -299,40 +271,40 @@
         ],
         "topNegative": [
           {
-            "text": "This app is a joke. I don't recommend downloading. This app continues to fail to send a notification to it subscribers. And it makes you reinstall your subscription. Despite there still charging for monthly payments. the process to delete your account/ cancel your subscription is ridiculous. And they still have the nerve to charge you after you cancel. And deleting your profile account is another nightmare of process. this company is terrible!",
+            "text": "The app lacks all the time which is really frustrating.",
             "rating": 1,
             "platform": "Android"
           },
           {
-            "text": "Stop taking off rebelde I hate it I still not done watching it put it backkkkkkkk",
+            "text": "Terrible App do not waste your money.",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "No la bajes se tarda horrible eso si te cobran bien puntual y lo peor es que no hay servicio al cliente para mejorar el servicio . Univisión se lees esto realmente es horrible la aplicación por más y mejor internet tengas en tu casa o en el trabajo .",
+            "text": "This app is a joke. I don't recommend downloading. This app continues to fail to send a notification to it subscribers. And it makes you reinstall your subscription. Despite there still charging for monthly payments. the process to delete your account/ cancel your subscription is ridiculous. And they still have the nerve to charge you after you cancel. And deleting your profile account is another nightmare of process. this company is terrible!",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           }
         ],
         "drivers": [
           {
-            "label": "stream",
-            "trend": "worsening"
-          },
-          {
             "label": "ads",
-            "trend": "worsening"
-          },
-          {
-            "label": "crash",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "update",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
-            "label": "buffer",
+            "label": "crash",
+            "trend": "steady"
+          },
+          {
+            "label": "stream",
+            "trend": "steady"
+          },
+          {
+            "label": "slow",
             "trend": "steady"
           }
         ]
@@ -341,20 +313,15 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75271
+        "rating": 4.75247
       },
       "android": {
         "rating": 4.2686567
       },
       "sentiment": {
-        "score": 0.574,
+        "score": 0.607,
         "scoreDelta": 0,
         "topPositive": [
-          {
-            "text": "Are the best 🥰",
-            "rating": 5,
-            "platform": "iOS"
-          },
           {
             "text": "awesome 😎👍",
             "rating": 5,
@@ -364,13 +331,18 @@
             "text": "great",
             "rating": 5,
             "platform": "Android"
+          },
+          {
+            "text": "Great 👍",
+            "rating": 5,
+            "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "It constantly says error or connection issues even though other seasons and episodes work. Only wanted to watch ONE show specifically so my family could understand but it kept saying error… again and again, I’ve seen this issue happen. Didn’t even get past the 4th episode in the FIRST SEASON and the app started having issues. The app seems to have just this major issue besides the lack of variety in movies but it’s SUPER INCONVENIENT.",
+            "text": "I don't even use this🤪",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
             "text": "Every time I try to watch Turkish programs, the music is too high & u hardly understand what they are talking bc the music overtakes",
@@ -386,14 +358,10 @@
         "drivers": [
           {
             "label": "ads",
-            "trend": "worsening"
-          },
-          {
-            "label": "crash",
             "trend": "steady"
           },
           {
-            "label": "login",
+            "label": "crash",
             "trend": "steady"
           },
           {
@@ -409,7 +377,7 @@
         "rating": 0
       },
       "android": {
-        "rating": 4.611842
+        "rating": 4.6120124
       },
       "sentiment": {
         "score": 0.615,
