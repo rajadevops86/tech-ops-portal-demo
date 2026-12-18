@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T07:55:03.588787+00:00",
+  "generated_utc": "2026-12-18T07:31:11.805570+00:00",
   "apps": [
     {
       "appName": "Aha",
@@ -7,12 +7,17 @@
         "rating": 4.52712
       },
       "android": {
-        "rating": 4.4240756
+        "rating": 4.4242415
       },
       "sentiment": {
-        "score": 0.728,
+        "score": 0.702,
         "scoreDelta": 0,
         "topPositive": [
+          {
+            "text": "excellent",
+            "rating": 5,
+            "platform": "Android"
+          },
           {
             "text": "Best experience",
             "rating": 5,
@@ -22,19 +27,9 @@
             "text": "best with affordable cost",
             "rating": 5,
             "platform": "Android"
-          },
-          {
-            "text": "Very good",
-            "rating": 5,
-            "platform": "Android"
           }
         ],
         "topNegative": [
-          {
-            "text": "poor",
-            "rating": 1,
-            "platform": "Android"
-          },
           {
             "text": "worst adds very frequently",
             "rating": 1,
@@ -42,6 +37,11 @@
           },
           {
             "text": "no new movies,, boring episodes",
+            "rating": 1,
+            "platform": "Android"
+          },
+          {
+            "text": "worst app",
             "rating": 1,
             "platform": "Android"
           }
@@ -57,13 +57,13 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53793
+        "rating": 4.53875
       },
       "android": {
-        "rating": 4.5945625
+        "rating": 4.594021
       },
       "sentiment": {
-        "score": 0.574,
+        "score": 0.567,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -114,10 +114,10 @@
     {
       "appName": "Unifi TV 2.0",
       "ios": {
-        "rating": 2.30663
+        "rating": 2.35627
       },
       "android": {
-        "rating": 3.5396826
+        "rating": 3.5357144
       },
       "sentiment": {
         "score": 0.523,
@@ -183,10 +183,10 @@
     {
       "appName": "Univision",
       "ios": {
-        "rating": 4.44334
+        "rating": 4.44309
       },
       "android": {
-        "rating": 3.7083926
+        "rating": 3.7041252
       },
       "sentiment": {
         "score": 0.5,
@@ -244,10 +244,10 @@
     {
       "appName": "Univision Now",
       "ios": {
-        "rating": 2.78764
+        "rating": 2.78743
       },
       "android": {
-        "rating": 3.4937124
+        "rating": 3.4928885
       },
       "sentiment": {
         "score": 0.509,
@@ -313,7 +313,7 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75247
+        "rating": 4.75241
       },
       "android": {
         "rating": 4.2686567
