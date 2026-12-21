@@ -1,23 +1,18 @@
 {
-  "generated_utc": "2026-12-20T07:22:55.976621+00:00",
+  "generated_utc": "2026-12-21T08:06:06.009330+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52715
+        "rating": 4.52717
       },
       "android": {
-        "rating": 4.4246445
+        "rating": 4.4246297
       },
       "sentiment": {
-        "score": 0.578,
+        "score": 0.678,
         "scoreDelta": 0,
         "topPositive": [
-          {
-            "text": "Must use app for Tamil and Telugu content. Best App.",
-            "rating": 5,
-            "platform": "iOS"
-          },
           {
             "text": "awesome",
             "rating": 5,
@@ -27,13 +22,18 @@
             "text": "excellent",
             "rating": 5,
             "platform": "Android"
+          },
+          {
+            "text": "very good 👍",
+            "rating": 5,
+            "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "All are very boring",
+            "text": "so bad experience not loading 😭😭😭😔😔😔",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
             "text": "worst experience",
@@ -48,23 +48,15 @@
         ],
         "drivers": [
           {
+            "label": "update",
+            "trend": "steady"
+          },
+          {
             "label": "login",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "ads",
-            "trend": "worsening"
-          },
-          {
-            "label": "buffer",
-            "trend": "steady"
-          },
-          {
-            "label": "crash",
-            "trend": "steady"
-          },
-          {
-            "label": "slow",
             "trend": "steady"
           }
         ]
@@ -73,10 +65,10 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53779
+        "rating": 4.53752
       },
       "android": {
-        "rating": 4.5951176
+        "rating": 4.5945625
       },
       "sentiment": {
         "score": 0.57,
@@ -150,26 +142,26 @@
             "platform": "Android"
           },
           {
-            "text": "The app experience keeps getting better. Keep it up TM!",
+            "text": "thank you for my reviews !!!!!!! 🍃🌇🌃⏰🏕️clade team will love astro go app and the most important watch the creature cases and my favourites channels cbeebies nick jr nickelodeon & moonbug kids",
             "rating": 5,
-            "platform": "iOS"
+            "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "Cannot log in even after clearing cache and reinstall. This was included in my fibre broadband. For years paid the extra monthly RM30 yet cannot access. terrible",
+            "text": "Black screen on mobile app. Unable to watch anything. TV app lags forever. Keep needing to restart it.",
             "rating": 1,
             "platform": "Android"
           },
           {
-            "text": "Terrible experience on TV because of the lag and the interface. Badly optimised. Fix this.",
+            "text": "Winner of the worst service. You call me to upgrade the plan I've been using and I agree. What did I get? I can't streaming the new plan, keeps asking me to Activate, didn't know how to activate and when I contacted you hardly to reach you. No chance I'll unsubscribe.",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "Unfriendly, the worst authentication",
+            "text": "Cannot log in even after clearing cache and reinstall. This was included in my fibre broadband. For years paid the extra monthly RM30 yet cannot access. terrible",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           }
         ],
         "drivers": [
@@ -178,15 +170,15 @@
             "trend": "worsening"
           },
           {
-            "label": "crash",
-            "trend": "worsening"
-          },
-          {
-            "label": "stream",
+            "label": "slow",
             "trend": "steady"
           },
           {
-            "label": "slow",
+            "label": "crash",
+            "trend": "steady"
+          },
+          {
+            "label": "stream",
             "trend": "steady"
           },
           {
@@ -199,10 +191,10 @@
     {
       "appName": "Univision",
       "ios": {
-        "rating": 4.44306
+        "rating": 4.44331
       },
       "android": {
-        "rating": 3.7088068
+        "rating": 3.7069702
       },
       "sentiment": {
         "score": 0.5,
@@ -260,10 +252,10 @@
     {
       "appName": "Univision Now",
       "ios": {
-        "rating": 2.78764
+        "rating": 2.78743
       },
       "android": {
-        "rating": 3.4961581
+        "rating": 3.4933994
       },
       "sentiment": {
         "score": 0.509,
@@ -329,10 +321,10 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75237
+        "rating": 4.75246
       },
       "android": {
-        "rating": 4.2686567
+        "rating": 4.2487564
       },
       "sentiment": {
         "score": 0.607,
