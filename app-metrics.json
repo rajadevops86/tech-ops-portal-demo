@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-12-24T08:01:35.746492+00:00",
+  "generated_utc": "2026-12-25T08:20:21.938431+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52715
+        "rating": 4.52711
       },
       "android": {
-        "rating": 4.4249797
+        "rating": 4.424691
       },
       "sentiment": {
-        "score": 0.69,
+        "score": 0.7,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -31,7 +31,7 @@
         ],
         "topNegative": [
           {
-            "text": "not uploading new movies very disappointing 😕",
+            "text": "very bad app so many ads coming .",
             "rating": 1,
             "platform": "Android"
           },
@@ -65,10 +65,10 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53774
+        "rating": 4.5376
       },
       "android": {
-        "rating": 4.5913434
+        "rating": 4.5913563
       },
       "sentiment": {
         "score": 0.566,
@@ -125,10 +125,10 @@
         "rating": 2.35784
       },
       "android": {
-        "rating": 3.547244
+        "rating": 3.5731225
       },
       "sentiment": {
-        "score": 0.519,
+        "score": 0.52,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -191,13 +191,13 @@
     {
       "appName": "Univision",
       "ios": {
-        "rating": 4.44341
+        "rating": 4.4432
       },
       "android": {
         "rating": 3.7073863
       },
       "sentiment": {
-        "score": 0.492,
+        "score": 0.5,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -218,9 +218,9 @@
         ],
         "topNegative": [
           {
-            "text": "TERRIBLE I connected my cable account and it is still saying I can’t watch on the app but when I connect on the Univision website it works. It did also work before. FIX YOUR APP",
+            "text": "Cannot connect if I'm streaming through YouTube TV. stupid",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
             "text": "Univision Now 2.0, Terrible 1/10",
@@ -235,23 +235,15 @@
         ],
         "drivers": [
           {
-            "label": "ads",
-            "trend": "worsening"
-          },
-          {
             "label": "stream",
-            "trend": "worsening"
-          },
-          {
-            "label": "update",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "crash",
             "trend": "steady"
           },
           {
-            "label": "login",
+            "label": "ads",
             "trend": "steady"
           }
         ]
@@ -260,10 +252,10 @@
     {
       "appName": "Univision Now",
       "ios": {
-        "rating": 2.78743
+        "rating": 2.78849
       },
       "android": {
-        "rating": 3.496137
+        "rating": 3.4953065
       },
       "sentiment": {
         "score": 0.509,
@@ -329,10 +321,10 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.7525
+        "rating": 4.75247
       },
       "android": {
-        "rating": 4.2686567
+        "rating": 4.2524753
       },
       "sentiment": {
         "score": 0.607,
