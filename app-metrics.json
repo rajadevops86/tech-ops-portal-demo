@@ -1,62 +1,70 @@
 {
-  "generated_utc": "2026-12-25T08:20:21.938431+00:00",
+  "generated_utc": "2026-12-26T07:58:03.802566+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52711
+        "rating": 4.52698
       },
       "android": {
-        "rating": 4.424691
+        "rating": 4.4246507
       },
       "sentiment": {
-        "score": 0.7,
+        "score": 0.585,
         "scoreDelta": 0,
         "topPositive": [
+          {
+            "text": "Must use app for Tamil and Telugu content. Best App.",
+            "rating": 5,
+            "platform": "iOS"
+          },
           {
             "text": "excellent",
             "rating": 5,
             "platform": "Android"
           },
           {
-            "text": "awesome",
+            "text": "Very good",
             "rating": 5,
-            "platform": "Android"
-          },
-          {
-            "text": "very nice",
-            "rating": 5,
-            "platform": "Android"
+            "platform": "iOS"
           }
         ],
         "topNegative": [
           {
-            "text": "very bad app so many ads coming .",
+            "text": "I am trying to use my Offer code from Phonepay, it is showing code invalid , worst App experience, unable to subscribe",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
-            "text": "bad",
+            "text": "Even after paying subscription ads pop up, it’s annoying as hell",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
-            "text": "so bad experience not loading 😭😭😭😔😔😔",
+            "text": "All are very boring",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           }
         ],
         "drivers": [
           {
-            "label": "ads",
-            "trend": "steady"
-          },
-          {
-            "label": "update",
-            "trend": "steady"
-          },
-          {
             "label": "login",
+            "trend": "worsening"
+          },
+          {
+            "label": "ads",
+            "trend": "worsening"
+          },
+          {
+            "label": "slow",
+            "trend": "steady"
+          },
+          {
+            "label": "buffer",
+            "trend": "steady"
+          },
+          {
+            "label": "crash",
             "trend": "steady"
           }
         ]
@@ -65,13 +73,13 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.5376
+        "rating": 4.5377
       },
       "android": {
-        "rating": 4.5913563
+        "rating": 4.5918427
       },
       "sentiment": {
-        "score": 0.566,
+        "score": 0.568,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -122,10 +130,10 @@
     {
       "appName": "Unifi TV 2.0",
       "ios": {
-        "rating": 2.35784
+        "rating": 2.35819
       },
       "android": {
-        "rating": 3.5731225
+        "rating": 3.6007905
       },
       "sentiment": {
         "score": 0.52,
@@ -197,7 +205,7 @@
         "rating": 3.7073863
       },
       "sentiment": {
-        "score": 0.5,
+        "score": 0.491,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -218,9 +226,9 @@
         ],
         "topNegative": [
           {
-            "text": "Cannot connect if I'm streaming through YouTube TV. stupid",
+            "text": "TERRIBLE I connected my cable account and it is still saying I can’t watch on the app but when I connect on the Univision website it works. It did also work before. FIX YOUR APP",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
             "text": "Univision Now 2.0, Terrible 1/10",
@@ -235,15 +243,23 @@
         ],
         "drivers": [
           {
+            "label": "ads",
+            "trend": "worsening"
+          },
+          {
+            "label": "login",
+            "trend": "worsening"
+          },
+          {
             "label": "stream",
-            "trend": "steady"
+            "trend": "worsening"
+          },
+          {
+            "label": "update",
+            "trend": "worsening"
           },
           {
             "label": "crash",
-            "trend": "steady"
-          },
-          {
-            "label": "ads",
             "trend": "steady"
           }
         ]
@@ -252,10 +268,10 @@
     {
       "appName": "Univision Now",
       "ios": {
-        "rating": 2.78849
+        "rating": 2.78802
       },
       "android": {
-        "rating": 3.4953065
+        "rating": 3.4972346
       },
       "sentiment": {
         "score": 0.509,
@@ -321,7 +337,7 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75247
+        "rating": 4.75246
       },
       "android": {
         "rating": 4.2524753
