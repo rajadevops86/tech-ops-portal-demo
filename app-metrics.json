@@ -1,70 +1,70 @@
 {
-  "generated_utc": "2026-12-26T07:58:03.802566+00:00",
+  "generated_utc": "2026-12-27T07:58:18.154742+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52698
+        "rating": 4.52691
       },
       "android": {
-        "rating": 4.4246507
+        "rating": 4.4249372
       },
       "sentiment": {
-        "score": 0.585,
+        "score": 0.652,
         "scoreDelta": 0,
         "topPositive": [
           {
-            "text": "Must use app for Tamil and Telugu content. Best App.",
-            "rating": 5,
-            "platform": "iOS"
-          },
-          {
-            "text": "excellent",
+            "text": "very good",
             "rating": 5,
             "platform": "Android"
           },
           {
-            "text": "Very good",
+            "text": "very nice and best quality",
             "rating": 5,
-            "platform": "iOS"
+            "platform": "Android"
+          },
+          {
+            "text": "great app good entertainment app..",
+            "rating": 5,
+            "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "I am trying to use my Offer code from Phonepay, it is showing code invalid , worst App experience, unable to subscribe",
+            "text": "Very worst app! Poor video quality and pathetic customer support. I purchased an annual subscription expecting 1080p quality as promised by Aha, but it still streams only in 720p. I have raised multiple complaints, but my issue remains unresolved even after 90 days. Customer support repeatedly asks me to clearcache, uninstall and reinstall the app. I have tried everything multiple times, but nothing works. They keep forwarding complaints to the technical team without any solution. Very disappoin",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "Even after paying subscription ads pop up, it’s annoying as hell",
+            "text": "This is the worst OTT app I have ever used, plagued by numerous bugs. You should at least consider replacing your IT team.. The app is crashing after a few minutes of video.",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "All are very boring",
+            "text": "bad",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           }
         ],
         "drivers": [
           {
-            "label": "login",
+            "label": "ads",
             "trend": "worsening"
           },
           {
-            "label": "ads",
-            "trend": "worsening"
+            "label": "stream",
+            "trend": "steady"
+          },
+          {
+            "label": "crash",
+            "trend": "steady"
           },
           {
             "label": "slow",
             "trend": "steady"
           },
           {
-            "label": "buffer",
-            "trend": "steady"
-          },
-          {
-            "label": "crash",
+            "label": "login",
             "trend": "steady"
           }
         ]
@@ -73,10 +73,10 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.5377
+        "rating": 4.53728
       },
       "android": {
-        "rating": 4.5918427
+        "rating": 4.5901103
       },
       "sentiment": {
         "score": 0.568,
@@ -130,7 +130,7 @@
     {
       "appName": "Unifi TV 2.0",
       "ios": {
-        "rating": 2.35819
+        "rating": 2.35854
       },
       "android": {
         "rating": 3.6007905
@@ -199,7 +199,7 @@
     {
       "appName": "Univision",
       "ios": {
-        "rating": 4.4432
+        "rating": 4.44316
       },
       "android": {
         "rating": 3.7073863
@@ -268,10 +268,10 @@
     {
       "appName": "Univision Now",
       "ios": {
-        "rating": 2.78802
+        "rating": 2.78754
       },
       "android": {
-        "rating": 3.4972346
+        "rating": 3.4955704
       },
       "sentiment": {
         "score": 0.509,
@@ -340,7 +340,7 @@
         "rating": 4.75246
       },
       "android": {
-        "rating": 4.2524753
+        "rating": 4.242574
       },
       "sentiment": {
         "score": 0.607,
