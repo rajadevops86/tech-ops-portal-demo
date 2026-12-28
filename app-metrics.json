@@ -1,49 +1,49 @@
 {
-  "generated_utc": "2026-12-27T07:58:18.154742+00:00",
+  "generated_utc": "2026-12-28T09:01:21.477229+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52691
+        "rating": 4.52696
       },
       "android": {
-        "rating": 4.4249372
+        "rating": 4.4249077
       },
       "sentiment": {
-        "score": 0.652,
+        "score": 0.56,
         "scoreDelta": 0,
         "topPositive": [
           {
+            "text": "Must use app for Tamil and Telugu content. Best App.",
+            "rating": 5,
+            "platform": "iOS"
+          },
+          {
+            "text": "Very good",
+            "rating": 5,
+            "platform": "iOS"
+          },
+          {
             "text": "very good",
-            "rating": 5,
-            "platform": "Android"
-          },
-          {
-            "text": "very nice and best quality",
-            "rating": 5,
-            "platform": "Android"
-          },
-          {
-            "text": "great app good entertainment app..",
             "rating": 5,
             "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "Very worst app! Poor video quality and pathetic customer support. I purchased an annual subscription expecting 1080p quality as promised by Aha, but it still streams only in 720p. I have raised multiple complaints, but my issue remains unresolved even after 90 days. Customer support repeatedly asks me to clearcache, uninstall and reinstall the app. I have tried everything multiple times, but nothing works. They keep forwarding complaints to the technical team without any solution. Very disappoin",
+            "text": "I am trying to use my Offer code from Phonepay, it is showing code invalid , worst App experience, unable to subscribe",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
-            "text": "This is the worst OTT app I have ever used, plagued by numerous bugs. You should at least consider replacing your IT team.. The app is crashing after a few minutes of video.",
+            "text": "Even after paying subscription ads pop up, it’s annoying as hell",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
-            "text": "bad",
+            "text": "All are very boring",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           }
         ],
         "drivers": [
@@ -52,8 +52,8 @@
             "trend": "worsening"
           },
           {
-            "label": "stream",
-            "trend": "steady"
+            "label": "login",
+            "trend": "worsening"
           },
           {
             "label": "crash",
@@ -64,7 +64,7 @@
             "trend": "steady"
           },
           {
-            "label": "login",
+            "label": "buffer",
             "trend": "steady"
           }
         ]
@@ -73,13 +73,13 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53728
+        "rating": 4.53759
       },
       "android": {
-        "rating": 4.5901103
+        "rating": 4.5903544
       },
       "sentiment": {
-        "score": 0.568,
+        "score": 0.541,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -100,14 +100,14 @@
         ],
         "topNegative": [
           {
-            "text": "This app is network replying app.. When im connection wifi.. The app cannot play the game.. But when i Transfer to Wifi connection.. It works.. 20% Rating",
-            "rating": 2,
-            "platform": "Android"
-          },
-          {
             "text": "I will not recommend this application to someone, it always need to UPGRADE your SUBSCRIPTION before watching an NBA game, additionally there's no replay. I am disappointed, as I expected to watch NBA game after its scheduled time. Unfortunately, you didn't meet my expectation.",
             "rating": 1,
             "platform": "Android"
+          },
+          {
+            "text": "I just subscribed but can't access the game that I wanted to watch!",
+            "rating": 1,
+            "platform": "iOS"
           },
           {
             "text": "useless",
@@ -119,6 +119,18 @@
           {
             "label": "stream",
             "trend": "worsening"
+          },
+          {
+            "label": "update",
+            "trend": "steady"
+          },
+          {
+            "label": "crash",
+            "trend": "steady"
+          },
+          {
+            "label": "login",
+            "trend": "steady"
           },
           {
             "label": "ads",
@@ -199,13 +211,13 @@
     {
       "appName": "Univision",
       "ios": {
-        "rating": 4.44316
+        "rating": 4.44313
       },
       "android": {
-        "rating": 3.7073863
+        "rating": 3.7018545
       },
       "sentiment": {
-        "score": 0.491,
+        "score": 0.5,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -226,9 +238,9 @@
         ],
         "topNegative": [
           {
-            "text": "TERRIBLE I connected my cable account and it is still saying I can’t watch on the app but when I connect on the Univision website it works. It did also work before. FIX YOUR APP",
+            "text": "Cannot connect if I'm streaming through YouTube TV. stupid",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
             "text": "Univision Now 2.0, Terrible 1/10",
@@ -243,23 +255,15 @@
         ],
         "drivers": [
           {
-            "label": "ads",
-            "trend": "worsening"
-          },
-          {
-            "label": "login",
-            "trend": "worsening"
-          },
-          {
             "label": "stream",
-            "trend": "worsening"
-          },
-          {
-            "label": "update",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "crash",
+            "trend": "steady"
+          },
+          {
+            "label": "ads",
             "trend": "steady"
           }
         ]
@@ -271,7 +275,7 @@
         "rating": 2.78754
       },
       "android": {
-        "rating": 3.4955704
+        "rating": 3.4952857
       },
       "sentiment": {
         "score": 0.509,
@@ -337,13 +341,13 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75246
+        "rating": 4.75255
       },
       "android": {
-        "rating": 4.242574
+        "rating": 4.2475247
       },
       "sentiment": {
-        "score": 0.607,
+        "score": 0.608,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -364,17 +368,17 @@
         ],
         "topNegative": [
           {
+            "text": "Me encanta aquí está mi novela favorita el secreto de feriha❤️",
+            "rating": 5,
+            "platform": "Android"
+          },
+          {
             "text": "I don't even use this🤪",
             "rating": 1,
             "platform": "Android"
           },
           {
             "text": "Every time I try to watch Turkish programs, the music is too high & u hardly understand what they are talking bc the music overtakes",
-            "rating": 1,
-            "platform": "Android"
-          },
-          {
-            "text": "This app would be five stars if they would just give it closed captions.",
             "rating": 1,
             "platform": "Android"
           }
