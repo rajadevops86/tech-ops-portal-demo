@@ -1,27 +1,27 @@
 {
-  "generated_utc": "2026-12-28T09:01:21.477229+00:00",
+  "generated_utc": "2026-12-29T08:57:07.360384+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52696
+        "rating": 4.52698
       },
       "android": {
-        "rating": 4.4249077
+        "rating": 4.4245944
       },
       "sentiment": {
-        "score": 0.56,
+        "score": 0.655,
         "scoreDelta": 0,
         "topPositive": [
           {
-            "text": "Must use app for Tamil and Telugu content. Best App.",
+            "text": "superb",
             "rating": 5,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "Very good",
-            "rating": 5,
-            "platform": "iOS"
+            "text": "in the best wishes 🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🙏🙏🙏🙏🙏🙏",
+            "rating": 3,
+            "platform": "Android"
           },
           {
             "text": "very good",
@@ -31,29 +31,29 @@
         ],
         "topNegative": [
           {
-            "text": "I am trying to use my Offer code from Phonepay, it is showing code invalid , worst App experience, unable to subscribe",
+            "text": "This is the worst OTT app I have ever used, plagued by numerous bugs. You should at least consider replacing your IT team.. The app is crashing after a few minutes of video.",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "Even after paying subscription ads pop up, it’s annoying as hell",
+            "text": "Unable to install in TV Unable to install in TV",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
-            "text": "All are very boring",
+            "text": "worst app .",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           }
         ],
         "drivers": [
           {
             "label": "ads",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
-            "label": "login",
-            "trend": "worsening"
+            "label": "stream",
+            "trend": "steady"
           },
           {
             "label": "crash",
@@ -64,7 +64,7 @@
             "trend": "steady"
           },
           {
-            "label": "buffer",
+            "label": "login",
             "trend": "steady"
           }
         ]
@@ -73,10 +73,10 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53759
+        "rating": 4.53817
       },
       "android": {
-        "rating": 4.5903544
+        "rating": 4.5886736
       },
       "sentiment": {
         "score": 0.541,
@@ -145,10 +145,10 @@
         "rating": 2.35854
       },
       "android": {
-        "rating": 3.6007905
+        "rating": 3.5843136
       },
       "sentiment": {
-        "score": 0.52,
+        "score": 0.522,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -190,15 +190,15 @@
             "trend": "worsening"
           },
           {
-            "label": "slow",
-            "trend": "steady"
-          },
-          {
             "label": "crash",
-            "trend": "steady"
+            "trend": "worsening"
           },
           {
             "label": "stream",
+            "trend": "steady"
+          },
+          {
+            "label": "slow",
             "trend": "steady"
           },
           {
@@ -217,7 +217,7 @@
         "rating": 3.7018545
       },
       "sentiment": {
-        "score": 0.5,
+        "score": 0.491,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -238,9 +238,9 @@
         ],
         "topNegative": [
           {
-            "text": "Cannot connect if I'm streaming through YouTube TV. stupid",
+            "text": "TERRIBLE I connected my cable account and it is still saying I can’t watch on the app but when I connect on the Univision website it works. It did also work before. FIX YOUR APP",
             "rating": 1,
-            "platform": "Android"
+            "platform": "iOS"
           },
           {
             "text": "Univision Now 2.0, Terrible 1/10",
@@ -255,15 +255,23 @@
         ],
         "drivers": [
           {
+            "label": "ads",
+            "trend": "worsening"
+          },
+          {
+            "label": "login",
+            "trend": "worsening"
+          },
+          {
             "label": "stream",
-            "trend": "steady"
+            "trend": "worsening"
+          },
+          {
+            "label": "update",
+            "trend": "worsening"
           },
           {
             "label": "crash",
-            "trend": "steady"
-          },
-          {
-            "label": "ads",
             "trend": "steady"
           }
         ]
@@ -341,10 +349,10 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75255
+        "rating": 4.75244
       },
       "android": {
-        "rating": 4.2475247
+        "rating": 4.267327
       },
       "sentiment": {
         "score": 0.608,
@@ -368,17 +376,17 @@
         ],
         "topNegative": [
           {
+            "text": "Jose de Jesus cisneros lemus Pico del tzirate 159 Colonia santiaguito Morelia michoacan mexico",
+            "rating": 5,
+            "platform": "Android"
+          },
+          {
             "text": "Me encanta aquí está mi novela favorita el secreto de feriha❤️",
             "rating": 5,
             "platform": "Android"
           },
           {
             "text": "I don't even use this🤪",
-            "rating": 1,
-            "platform": "Android"
-          },
-          {
-            "text": "Every time I try to watch Turkish programs, the music is too high & u hardly understand what they are talking bc the music overtakes",
             "rating": 1,
             "platform": "Android"
           }
