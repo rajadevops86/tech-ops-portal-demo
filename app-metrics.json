@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T08:57:07.360384+00:00",
+  "generated_utc": "2026-12-30T08:48:46.366725+00:00",
   "apps": [
     {
       "appName": "Aha",
@@ -7,12 +7,17 @@
         "rating": 4.52698
       },
       "android": {
-        "rating": 4.4245944
+        "rating": 4.4243407
       },
       "sentiment": {
-        "score": 0.655,
+        "score": 0.62,
         "scoreDelta": 0,
         "topPositive": [
+          {
+            "text": "Excellent",
+            "rating": 5,
+            "platform": "Android"
+          },
           {
             "text": "superb",
             "rating": 5,
@@ -22,21 +27,16 @@
             "text": "in the best wishes 🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🙏🙏🙏🙏🙏🙏",
             "rating": 3,
             "platform": "Android"
-          },
-          {
-            "text": "very good",
-            "rating": 5,
-            "platform": "Android"
           }
         ],
         "topNegative": [
           {
-            "text": "This is the worst OTT app I have ever used, plagued by numerous bugs. You should at least consider replacing your IT team.. The app is crashing after a few minutes of video.",
+            "text": "very bad",
             "rating": 1,
             "platform": "Android"
           },
           {
-            "text": "Unable to install in TV Unable to install in TV",
+            "text": "worst",
             "rating": 1,
             "platform": "Android"
           },
@@ -49,6 +49,10 @@
         "drivers": [
           {
             "label": "ads",
+            "trend": "worsening"
+          },
+          {
+            "label": "slow",
             "trend": "steady"
           },
           {
@@ -57,10 +61,6 @@
           },
           {
             "label": "crash",
-            "trend": "steady"
-          },
-          {
-            "label": "slow",
             "trend": "steady"
           },
           {
@@ -76,10 +76,10 @@
         "rating": 4.53817
       },
       "android": {
-        "rating": 4.5886736
+        "rating": 4.5875187
       },
       "sentiment": {
-        "score": 0.541,
+        "score": 0.568,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -100,14 +100,14 @@
         ],
         "topNegative": [
           {
-            "text": "I will not recommend this application to someone, it always need to UPGRADE your SUBSCRIPTION before watching an NBA game, additionally there's no replay. I am disappointed, as I expected to watch NBA game after its scheduled time. Unfortunately, you didn't meet my expectation.",
-            "rating": 1,
+            "text": "This app is network replying app.. When im connection wifi.. The app cannot play the game.. But when i Transfer to Wifi connection.. It works.. 20% Rating",
+            "rating": 2,
             "platform": "Android"
           },
           {
-            "text": "I just subscribed but can't access the game that I wanted to watch!",
+            "text": "I will not recommend this application to someone, it always need to UPGRADE your SUBSCRIPTION before watching an NBA game, additionally there's no replay. I am disappointed, as I expected to watch NBA game after its scheduled time. Unfortunately, you didn't meet my expectation.",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
             "text": "useless",
@@ -119,18 +119,6 @@
           {
             "label": "stream",
             "trend": "worsening"
-          },
-          {
-            "label": "update",
-            "trend": "steady"
-          },
-          {
-            "label": "crash",
-            "trend": "steady"
-          },
-          {
-            "label": "login",
-            "trend": "steady"
           },
           {
             "label": "ads",
@@ -145,7 +133,7 @@
         "rating": 2.35854
       },
       "android": {
-        "rating": 3.5843136
+        "rating": 3.6007752
       },
       "sentiment": {
         "score": 0.522,
@@ -283,7 +271,7 @@
         "rating": 2.78754
       },
       "android": {
-        "rating": 3.4952857
+        "rating": 3.4916482
       },
       "sentiment": {
         "score": 0.509,
@@ -349,10 +337,10 @@
     {
       "appName": "Canela.TV",
       "ios": {
-        "rating": 4.75244
+        "rating": 4.75269
       },
       "android": {
-        "rating": 4.267327
+        "rating": 4.2475247
       },
       "sentiment": {
         "score": 0.608,
