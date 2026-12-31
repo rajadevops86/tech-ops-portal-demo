@@ -1,18 +1,23 @@
 {
-  "generated_utc": "2026-12-30T08:48:46.366725+00:00",
+  "generated_utc": "2026-12-31T08:47:56.639762+00:00",
   "apps": [
     {
       "appName": "Aha",
       "ios": {
-        "rating": 4.52698
+        "rating": 4.52694
       },
       "android": {
-        "rating": 4.4243407
+        "rating": 4.42459
       },
       "sentiment": {
-        "score": 0.62,
+        "score": 0.621,
         "scoreDelta": 0,
         "topPositive": [
+          {
+            "text": "excellent 👌",
+            "rating": 5,
+            "platform": "Android"
+          },
           {
             "text": "Excellent",
             "rating": 5,
@@ -21,11 +26,6 @@
           {
             "text": "superb",
             "rating": 5,
-            "platform": "Android"
-          },
-          {
-            "text": "in the best wishes 🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🙏🙏🙏🙏🙏🙏",
-            "rating": 3,
             "platform": "Android"
           }
         ],
@@ -48,23 +48,19 @@
         ],
         "drivers": [
           {
-            "label": "ads",
+            "label": "stream",
             "trend": "worsening"
           },
           {
+            "label": "ads",
+            "trend": "steady"
+          },
+          {
+            "label": "buffer",
+            "trend": "steady"
+          },
+          {
             "label": "slow",
-            "trend": "steady"
-          },
-          {
-            "label": "stream",
-            "trend": "steady"
-          },
-          {
-            "label": "crash",
-            "trend": "steady"
-          },
-          {
-            "label": "login",
             "trend": "steady"
           }
         ]
@@ -73,10 +69,10 @@
     {
       "appName": "Pilipinas Live",
       "ios": {
-        "rating": 4.53817
+        "rating": 4.53828
       },
       "android": {
-        "rating": 4.5875187
+        "rating": 4.5872355
       },
       "sentiment": {
         "score": 0.568,
@@ -133,7 +129,7 @@
         "rating": 2.35854
       },
       "android": {
-        "rating": 3.6007752
+        "rating": 3.596838
       },
       "sentiment": {
         "score": 0.522,
@@ -202,10 +198,10 @@
         "rating": 4.44313
       },
       "android": {
-        "rating": 3.7018545
+        "rating": 3.6961484
       },
       "sentiment": {
-        "score": 0.491,
+        "score": 0.5,
         "scoreDelta": 0,
         "topPositive": [
           {
@@ -226,9 +222,9 @@
         ],
         "topNegative": [
           {
-            "text": "TERRIBLE I connected my cable account and it is still saying I can’t watch on the app but when I connect on the Univision website it works. It did also work before. FIX YOUR APP",
+            "text": "Cannot connect if I'm streaming through YouTube TV. stupid",
             "rating": 1,
-            "platform": "iOS"
+            "platform": "Android"
           },
           {
             "text": "Univision Now 2.0, Terrible 1/10",
@@ -243,23 +239,15 @@
         ],
         "drivers": [
           {
-            "label": "ads",
-            "trend": "worsening"
-          },
-          {
-            "label": "login",
-            "trend": "worsening"
-          },
-          {
             "label": "stream",
-            "trend": "worsening"
-          },
-          {
-            "label": "update",
-            "trend": "worsening"
+            "trend": "steady"
           },
           {
             "label": "crash",
+            "trend": "steady"
+          },
+          {
+            "label": "ads",
             "trend": "steady"
           }
         ]
@@ -271,7 +259,7 @@
         "rating": 2.78754
       },
       "android": {
-        "rating": 3.4916482
+        "rating": 3.4947016
       },
       "sentiment": {
         "score": 0.509,
@@ -340,7 +328,7 @@
         "rating": 4.75269
       },
       "android": {
-        "rating": 4.2475247
+        "rating": 4.2623763
       },
       "sentiment": {
         "score": 0.608,
